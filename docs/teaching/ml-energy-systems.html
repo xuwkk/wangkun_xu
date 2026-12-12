@@ -34,12 +34,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,12 +79,14 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
 
 
 <link rel="stylesheet" href="../styles/site.css">
+<link rel="stylesheet" href="../styles/academic.css">
+<link rel="stylesheet" href="../styles/teaching.css">
 <meta property="og:title" content="Introduction to Machine Learning for Energy Systems – Wangkun Xu">
 <meta property="og:description" content="MECH70039 guest lecture and hands-on machine-learning tutorial.">
 <meta property="og:site_name" content="Wangkun Xu">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed academic-page teaching-page course-detail-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -146,7 +147,7 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -155,15 +156,14 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
    
   <ul class="collapse">
   <li><a href="#course-materials" id="toc-course-materials" class="nav-link active" data-scroll-target="#course-materials">Course materials</a></li>
-  <li><a href="#module-aims" id="toc-module-aims" class="nav-link" data-scroll-target="#module-aims">Module aims</a></li>
-  <li><a href="#intended-learning-outcomes" id="toc-intended-learning-outcomes" class="nav-link" data-scroll-target="#intended-learning-outcomes">Intended learning outcomes</a></li>
-  <li><a href="#content-outline" id="toc-content-outline" class="nav-link" data-scroll-target="#content-outline">Content outline</a></li>
+  <li><a href="#intended-learning-outcomes" id="toc-intended-learning-outcomes" class="nav-link" data-scroll-target="#intended-learning-outcomes">Topics and learning outcomes</a></li>
   <li><a href="#hands-on-tutorial" id="toc-hands-on-tutorial" class="nav-link" data-scroll-target="#hands-on-tutorial">Hands-on tutorial</a></li>
+  <li><a href="#course-details" id="toc-course-details" class="nav-link" data-scroll-target="#course-details">Course details</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -177,7 +177,7 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
 </div>
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
   
@@ -189,84 +189,34 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
 </header>
 
 
-<dl class="detail-meta">
-<div>
-<dt>
-Course
-</dt>
-<dd>
-MECH70039 · Data Science and Digitalisation
-</dd>
-</div>
-<div>
-<dt>
-Programme
-</dt>
-<dd>
-MSc Sustainable Energy Futures
-</dd>
-</div>
-<div>
-<dt>
-Role
-</dt>
-<dd>
-Guest Lecturer
-</dd>
-</div>
-<div>
-<dt>
-Year
-</dt>
-<dd>
-2025–26
-</dd>
-</div>
-</dl>
-<p>This four-hour short course provides a practical introduction to machine learning for energy-system data. It combines a two-hour lecture with a two-hour hands-on tutorial.</p>
+<p><span id="module-aims"></span>This short course introduces machine learning for energy-system data through a two-hour lecture and a two-hour hands-on tutorial. Students use forecasting, classification, anomaly detection, and clustering to explore how data quality and model selection affect performance on new data.</p>
 <section id="course-materials" class="level2">
-<h2 class="anchored" data-anchor-id="course-materials">Course materials</h2>
-<div class="resource-list">
-<div class="resource-item">
-<strong>Lecture notes</strong><br><a href="../material/teaching/mech70039/MECH70039_Intro2ML_2526.pdf">Download PDF</a>
-</div>
-<div class="resource-item">
-<strong>Python tutorial</strong><br><a href="https://github.com/xuwkk/intro2ml-coding-tutorial">Open on GitHub</a>
-</div>
-</div>
-</section>
-<section id="module-aims" class="level2">
-<h2 class="anchored" data-anchor-id="module-aims">Module aims</h2>
-<p>Equip students with a practical ML toolkit for energy-data problems—including forecasting, classification, anomaly detection, and clustering—and the ability to reason about generalisation, model selection, and data quality in real pipelines.</p>
+<h2 data-anchor-id="course-materials">Course materials</h2>
+<!-- Generated by scripts/build_teaching.py; edit data/teaching.yml instead. -->
+<ul class="course-materials-list">
+  <li><a href="../material/teaching/mech70039/MECH70039_Intro2ML_2526.pdf">Lecture notes (Download PDF)</a></li>
+  <li><a href="https://github.com/xuwkk/intro2ml-coding-tutorial">Python tutorial (Open on GitHub)</a></li>
+</ul>
+
 </section>
 <section id="intended-learning-outcomes" class="level2">
-<h2 class="anchored" data-anchor-id="intended-learning-outcomes">Intended learning outcomes</h2>
-<p>By the end of the course, students should be able to:</p>
+<h2 data-anchor-id="intended-learning-outcomes">Topics and learning outcomes</h2>
+<p><span id="content-outline"></span>By the end of the course, students should be able to:</p>
 <ol type="1">
-<li>Formulate regression, classification, supervised-learning, and unsupervised-learning tasks in energy systems.</li>
+<li>Frame supervised and unsupervised tasks for renewables, inverter-dominated grids, and other energy-system applications. Identify which problems call for regression or classification.</li>
 <li>Train and interpret baseline models including linear regression, logistic regression, and support-vector machines.</li>
-<li>Apply PCA and k-means for dimensionality reduction, visualisation, and clustering.</li>
-<li>Use appropriate regression and classification performance metrics and explain their trade-offs.</li>
-<li>Diagnose underfitting and overfitting, explain model capacity, and apply regularisation.</li>
-<li>Conduct hyperparameter tuning with correct training, validation, and test splits.</li>
-<li>Explain where reinforcement learning is relevant at a high level.</li>
+<li>Apply PCA and k-means for dimensionality reduction, visualisation, and clustering, including anomaly discovery.</li>
+<li>Choose regression and classification metrics, including MSE, and explain their trade-offs.</li>
+<li>Diagnose underfitting and overfitting, explain model capacity and the No Free Lunch principle, and apply regularisation.</li>
+<li>Tune hyperparameters using appropriate training, validation, and test splits.</li>
+<li>Explain where reinforcement learning is relevant to energy systems.</li>
 <li>Describe the motivation for foundation models, with emphasis on time-series models such as Chronos.</li>
-<li>Identify major energy and weather data sources and assess data-quality risks.</li>
+<li>Identify energy and weather data sources, including ENTSO-E and ERA5, and assess data-quality risks.</li>
 </ol>
 </section>
-<section id="content-outline" class="level2">
-<h2 class="anchored" data-anchor-id="content-outline">Content outline</h2>
-<ul>
-<li><strong>ML framing for energy systems:</strong> renewables, inverter-dominated grids, operational data, and task taxonomy.</li>
-<li><strong>Supervised learning:</strong> linear regression, logistic regression, support-vector machines, and practical model fitting.</li>
-<li><strong>Unsupervised learning:</strong> PCA, k-means, visualisation, and anomaly discovery.</li>
-<li><strong>Evaluation and generalisation:</strong> MSE, classification metrics, capacity, overfitting, and regularisation.</li>
-<li><strong>Special topics:</strong> No Free Lunch intuition, time-series foundation models, and energy-data sources such as ENTSO-E and ERA5.</li>
-</ul>
-</section>
 <section id="hands-on-tutorial" class="level2">
-<h2 class="anchored" data-anchor-id="hands-on-tutorial">Hands-on tutorial</h2>
-<p>The <a href="https://github.com/xuwkk/intro2ml-coding-tutorial">open tutorial repository</a> contains:</p>
+<h2 data-anchor-id="hands-on-tutorial">Hands-on tutorial</h2>
+<p>The Python tutorial includes four worked examples.</p>
 <ul>
 <li><code>svm.py</code> — binary classification with an SVM on a non-linearly separable dataset;</li>
 <li><code>pca.py</code> — PCA dimensionality reduction and visualisation;</li>
@@ -274,6 +224,18 @@ Year
 <li><code>chronos_example.py</code> — zero-shot energy-price forecasting with Amazon Chronos.</li>
 </ul>
 <p>Students can run the examples in Google Colab or locally using NumPy, Matplotlib, scikit-learn, pandas, and <code>chronos-forecasting</code>.</p>
+</section>
+<section id="course-details" class="level2">
+<h2 data-anchor-id="course-details">Course details</h2>
+<!-- Generated by scripts/build_teaching.py; edit data/teaching.yml instead. -->
+<dl class="course-details">
+  <div><dt>Course</dt><dd>MECH70039 · Data Science and Digitalisation</dd></div>
+  <div><dt>Programme</dt><dd>MSc Sustainable Energy Futures</dd></div>
+  <div><dt>Role</dt><dd>Guest Lecturer</dd></div>
+  <div><dt>Year</dt><dd>2025–26</dd></div>
+  <div><dt>Institution</dt><dd>Energy Futures Lab, Imperial College London</dd></div>
+</dl>
+
 
 
 </section>
@@ -299,13 +261,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

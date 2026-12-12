@@ -36,12 +36,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,125 +77,13 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-id','listing-title','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-documentation','listing-install','listing-application','listing-marker','listing-tone',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
+      valueNames: ['listing-id','listing-title','listing-home-summary','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-documentation','listing-install','listing-application',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
       
-      searchColumns: ["listing-id","listing-title","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-documentation","listing-install","listing-application","listing-marker","listing-tone"],
+      searchColumns: ["listing-id","listing-title","listing-home-summary","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-documentation","listing-install","listing-application"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-scientific-packages'] = new List('listing-scientific-packages', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-research-code .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-id','listing-title','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-paper','listing-marker','listing-tone',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
-      
-      searchColumns: ["listing-id","listing-title","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-paper","listing-marker","listing-tone"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-research-code'] = new List('listing-research-code', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-academic-utilities .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-id','listing-title','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-install',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
-      
-      searchColumns: ["listing-id","listing-title","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-install"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-academic-utilities'] = new List('listing-academic-utilities', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-project-tools .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-id','listing-title','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-demo',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
-      
-      searchColumns: ["listing-id","listing-title","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-demo"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-project-tools'] = new List('listing-project-tools', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-teaching-tutorials .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-id','listing-title','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-course','listing-marker','listing-tone',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
-      
-      searchColumns: ["listing-id","listing-title","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-course","listing-marker","listing-tone"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-teaching-tutorials'] = new List('listing-teaching-tutorials', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -252,12 +139,14 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles/site.css">
+<link rel="stylesheet" href="styles/academic.css">
+<link rel="stylesheet" href="styles/software.css">
 <meta property="og:title" content="Software – Wangkun Xu">
-<meta property="og:description" content="Scientific packages, research code, project tools, and teaching tutorials.">
+<meta property="og:description" content="Scientific software and datasets for power systems, optimisation, and machine learning.">
 <meta property="og:site_name" content="Wangkun Xu">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed academic-page software-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -321,21 +210,9 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul class="collapse">
-  <li><a href="#scientific-packages" id="toc-scientific-packages" class="nav-link active" data-scroll-target="#scientific-packages">Scientific packages</a></li>
-  <li><a href="#research-code" id="toc-research-code" class="nav-link" data-scroll-target="#research-code">Research code</a></li>
-  <li><a href="#academic-utilities" id="toc-academic-utilities" class="nav-link" data-scroll-target="#academic-utilities">Academic utilities</a></li>
-  <li><a href="#project-tools" id="toc-project-tools" class="nav-link" data-scroll-target="#project-tools">Project tools</a></li>
-  <li><a href="#teaching-tutorials" id="toc-teaching-tutorials" class="nav-link" data-scroll-target="#teaching-tutorials">Teaching tutorials</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -344,12 +221,12 @@ window.Quarto = {
 
 <div>
   <div class="description">
-    Scientific packages, research code, project tools, and teaching tutorials.
+    Scientific software and datasets for power systems, optimisation, and machine learning.
   </div>
 </div>
 
 
-<div class="quarto-title-meta column-page-left">
+<div class="quarto-title-meta column-page">
 
     
   
@@ -361,82 +238,69 @@ window.Quarto = {
 </header>
 
 
-<p>This page collects all reusable scientific packages, research code, academic utilities, project tools, and open teaching tutorials.</p>
-<section id="scientific-packages" class="level2">
-<h2 class="anchored" data-anchor-id="scientific-packages">Scientific packages</h2>
-<p>Installable and documented tools for power-system modelling, differentiable optimisation, and optimisation diagnostics.</p>
+<p>Reusable software and datasets for power-system modelling, optimisation, and machine learning. Code accompanying individual papers is linked from <a href="./research.html">Research</a>.</p>
 <div id="listing-scientific-packages" class="quarto-listing quarto-listing-container-custom">
-<div class="software-grid list">
+<div class="software-project-list list">
 
-  <article class="software-card" id="ncet" data-index="0" data-listing-priority-sort="1">
-    <div class="software-head">
-      <p class="software-title listing-title">NCET</p>
-    </div>
-    <p class="software-description listing-description">NCET (Neural-network Constraint Embedding Toolkit) converts supported PyTorch neural networks into exact mixed-integer linear constraints compiled by CVXPY.</p>
+  
+  <article class="software-project" id="ncet" data-index="0" data-listing-priority-sort="1">
+    <h3 class="software-project-title listing-title">
+      
+        <a href="https://xuwkk.github.io/NCET/">NCET</a>
+      
+    </h3>
+    <p class="software-project-description listing-description">NCET (Neural-network Constraint Embedding Toolkit) converts supported PyTorch neural networks into exact mixed-integer linear constraints compiled by CVXPY.</p>
     
-      <div class="software-meta">Neural stability surrogates · Stability-constrained optimization</div>
+      <p class="software-project-context">Neural stability surrogates · Stability-constrained optimization</p>
     
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/NCET">GitHub</a>
-      <a class="software-action" href="https://xuwkk.github.io/NCET/">Documentation</a>
-      <a class="software-action" href="https://pypi.org/project/ncet/">Install</a>
-      <a class="software-action" href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">Application</a>
+    <div class="software-project-links">
+      <a href="https://github.com/xuwkk/NCET" aria-label="GitHub: NCET">GitHub</a>
+      <a href="https://xuwkk.github.io/NCET/" aria-label="Documentation: NCET">Documentation</a>
+      <a href="https://pypi.org/project/ncet/" aria-label="Install: NCET">Install</a>
+      <a href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial" aria-label="Application: NCET">Application</a>
       
       
       
     </div>
   </article>
 
-  <article class="software-card" id="diffapqp" data-index="1" data-listing-priority-sort="2">
-    <div class="software-head">
-      <p class="software-title listing-title">DiffAPQP</p>
-    </div>
-    <p class="software-description listing-description">Differentiable PyTorch layers for affine-parametric quadratic and linear programs expressed directly in CVXPY.</p>
-    
-      <div class="software-meta">Differentiable optimisation · Decision-focused learning</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/diffapqp">GitHub</a>
-      <a class="software-action" href="https://xuwkk.github.io/diffapqp/">Documentation</a>
-      <a class="software-action" href="https://pypi.org/project/diffapqp/">Install</a>
-      <a class="software-action" href="https://github.com/xuwkk/diffapqp_power_systems">Application</a>
+  
+  <article class="software-project" id="diffapqp" data-index="1" data-listing-priority-sort="2">
+    <h3 class="software-project-title listing-title">
       
+        <a href="https://xuwkk.github.io/diffapqp/">DiffAPQP</a>
       
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="gridforge" data-index="2" data-listing-priority-sort="3">
-    <div class="software-head">
-      <p class="software-title listing-title">GridForge</p>
-    </div>
-    <p class="software-description listing-description">Build optimisation-ready power-system cases with profile dataset from PYPOWER or MATPOWER grids, YAML configurations, and bus-level time-series data.</p>
+    </h3>
+    <p class="software-project-description listing-description">Differentiable PyTorch layers for affine-parametric quadratic and linear programs expressed directly in CVXPY.</p>
     
-      <div class="software-meta">Power-system testbeds · Data pipelines · CVXPY</div>
+      <p class="software-project-context">Differentiable optimisation · Decision-focused learning</p>
     
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/gridforge">GitHub</a>
-      <a class="software-action" href="https://xuwkk.github.io/gridforge/">Documentation</a>
-      <a class="software-action" href="https://pypi.org/project/powergridforge/">Install</a>
-      
+    <div class="software-project-links">
+      <a href="https://github.com/xuwkk/diffapqp" aria-label="GitHub: DiffAPQP">GitHub</a>
+      <a href="https://xuwkk.github.io/diffapqp/" aria-label="Documentation: DiffAPQP">Documentation</a>
+      <a href="https://pypi.org/project/diffapqp/" aria-label="Install: DiffAPQP">Install</a>
+      <a href="https://github.com/xuwkk/diffapqp_power_systems" aria-label="Application: DiffAPQP">Application</a>
       
       
       
     </div>
   </article>
 
-  <article class="software-card" id="cvxpy-summary" data-index="3" data-listing-priority-sort="4">
-    <div class="software-head">
-      <p class="software-title listing-title">CVXPY Summary</p>
-    </div>
-    <p class="software-description listing-description">Inspect and debug CVXPY models through compact summaries of variables, constraints, parameters, compliance, and solver statistics.</p>
-    
-      <div class="software-meta">Optimisation diagnostics · Model inspection</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/cvxpy_summary">GitHub</a>
+  
+  <article class="software-project" id="gridforge" data-index="2" data-listing-priority-sort="3">
+    <h3 class="software-project-title listing-title">
       
-      <a class="software-action" href="https://pypi.org/project/cvxpy-summary/">Install</a>
+        <a href="https://xuwkk.github.io/gridforge/">GridForge</a>
+      
+    </h3>
+    <p class="software-project-description listing-description">Build optimisation-ready power-system cases with profile dataset from PYPOWER or MATPOWER grids, YAML configurations, and bus-level time-series data.</p>
+    
+      <p class="software-project-context">Power-system testbeds · Data pipelines · CVXPY</p>
+    
+    <div class="software-project-links">
+      <a href="https://github.com/xuwkk/gridforge" aria-label="GitHub: GridForge">GitHub</a>
+      <a href="https://xuwkk.github.io/gridforge/" aria-label="Documentation: GridForge">Documentation</a>
+      <a href="https://pypi.org/project/powergridforge/" aria-label="Install: GridForge">Install</a>
       
       
       
@@ -444,232 +308,43 @@ window.Quarto = {
     </div>
   </article>
 
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
-<section id="research-code" class="level2">
-<h2 class="anchored" data-anchor-id="research-code">Research code</h2>
-<p>Implementations connected to publications in learning-augmented optimisation, decision-focused learning, stability, cybersecurity, and multi-agent control.</p>
-<div id="listing-research-code" class="quarto-listing quarto-listing-container-custom">
-<div class="software-grid list">
-
-  <article class="software-card" id="diffapqp-power-systems" data-index="0" data-listing-priority-sort="1">
-    <div class="software-head">
-      <p class="software-title listing-title">DiffAPQP power-system experiments</p>
-    </div>
-    <p class="software-description listing-description">Reproducible IEEE 118-bus experiments comparing DiffAPQP and CvxpyLayers for closed-loop and counterfactual decision-focused learning with economic dispatch and redispatch.</p>
+  
+  <article class="software-project" id="grid-data-pool" data-index="3" data-listing-priority-sort="4">
+    <h3 class="software-project-title listing-title">
+      
+        <a href="https://github.com/xuwkk/GridDataPool#coverage">Grid Data Pool</a>
+      
+    </h3>
+    <p class="software-project-description listing-description">Reproducible datasets linking power-grid models with geographically matched operating profiles and weather data for optimisation and machine-learning research.</p>
     
-      <div class="software-meta">Decision-focused learning · Economic dispatch · IEEE 118-bus</div>
+      <p class="software-project-context">Power-system datasets · Spatial and temporal alignment · Forecasting and optimisation</p>
     
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/diffapqp_power_systems">GitHub</a>
+    <div class="software-project-links">
+      <a href="https://github.com/xuwkk/GridDataPool" aria-label="GitHub: Grid Data Pool">GitHub</a>
+      <a href="https://github.com/xuwkk/GridDataPool#coverage" aria-label="Documentation: Grid Data Pool">Documentation</a>
       
       
       
       
-      <a class="software-action" href="https://arxiv.org/abs/2608.04189">Related paper</a>
       
     </div>
   </article>
 
-  <article class="software-card" id="icnn-constraint-learning" data-index="1" data-listing-priority-sort="2">
-    <div class="software-head">
-      <p class="software-title listing-title">ICNN constraint learning</p>
-    </div>
-    <p class="software-description listing-description">Input-convex neural-network surrogates for small-signal stability constraints in unit commitment on IEEE 14- and 118-bus systems.</p>
+  
+  <article class="software-project" id="cvxpy-summary" data-index="4" data-listing-priority-sort="5">
+    <h3 class="software-project-title listing-title">
+      
+        <a href="https://github.com/xuwkk/cvxpy_summary">CVXPY Summary</a>
+      
+    </h3>
+    <p class="software-project-description listing-description">Inspect and debug CVXPY models through compact summaries of variables, constraints, parameters, compliance, and solver statistics.</p>
     
-      <div class="software-meta">Stability-constrained optimisation · IBR-dominated systems</div>
+      <p class="software-project-context">Optimisation diagnostics · Model inspection</p>
     
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/icnn_constraint_learning">GitHub</a>
+    <div class="software-project-links">
+      <a href="https://github.com/xuwkk/cvxpy_summary" aria-label="GitHub: CVXPY Summary">GitHub</a>
       
-      
-      
-      
-      <a class="software-action" href="https://ieeexplore.ieee.org/abstract/document/11593421/">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="lapso" data-index="2" data-listing-priority-sort="3">
-    <div class="software-head">
-      <p class="software-title listing-title">LAPSO experimental framework</p>
-    </div>
-    <p class="software-description listing-description">Experiments for studying learning-augmented power-system operations through a unified optimisation view.</p>
-    
-      <div class="software-meta">Learning-augmented optimisation · Paper-linked</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/lapso_exp">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://arxiv.org/abs/2505.05203">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="task-aware-unlearning" data-index="3" data-listing-priority-sort="5">
-    <div class="software-head">
-      <p class="software-title listing-title">Task-aware machine unlearning</p>
-    </div>
-    <p class="software-description listing-description">Implementation accompanying task-aware machine unlearning for load forecasting and downstream decision quality.</p>
-    
-      <div class="software-meta">Machine unlearning · Load forecasting</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/task_aware_machine_unlearning">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://ieeexplore.ieee.org/abstract/document/10472091">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="e2e-at" data-index="4" data-listing-priority-sort="6">
-    <div class="software-head">
-      <p class="software-title listing-title">E2E-AT</p>
-    </div>
-    <p class="software-description listing-description">Code for the task-aware end-to-end learning framework designed to tackle uncertainty in downstream decisions.</p>
-    
-      <div class="software-meta">Decision-focused learning · Uncertainty</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/E2E-AT">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://arxiv.org/abs/2312.10587">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="frequency-sampling" data-index="5" data-listing-priority-sort="7">
-    <div class="software-head">
-      <p class="software-title listing-title">Frequency stability sampling with forward-mode AD</p>
-    </div>
-    <p class="software-description listing-description">Efficient sampling tools for learning frequency-stability constraints using forward-mode automatic differentiation.</p>
-    
-      <div class="software-meta">Stability constraints · Automatic differentiation</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/frequency_sample_ad">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://arxiv.org/abs/2407.15045">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="ddet-mtd" data-index="6" data-listing-priority-sort="8">
-    <div class="software-head">
-      <p class="software-title listing-title">DDET-MTD</p>
-    </div>
-    <p class="software-description listing-description">Implementation of event-triggered moving target defence that blends grid data and physical models.</p>
-    
-      <div class="software-meta">Power-grid cybersecurity · Moving target defence</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/DDET-MTD">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://ieeexplore.ieee.org/abstract/document/9998121">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="robust-mtd" data-index="7" data-listing-priority-sort="9">
-    <div class="software-head">
-      <p class="software-title listing-title">Robust MTD</p>
-    </div>
-    <p class="software-description listing-description">Code accompanying robust moving target defence against false-data injection attacks in power grids.</p>
-    
-      <div class="software-meta">Robust control · Power-grid cybersecurity</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/Robust_MTD">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://ieeexplore.ieee.org/document/9905637">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="mapdn" data-index="8" data-listing-priority-sort="10">
-    <div class="software-head">
-      <p class="software-title listing-title">MAPDN</p>
-    </div>
-    <p class="software-description listing-description">Multi-agent reinforcement-learning environment and methods for active voltage control on power distribution networks.</p>
-    
-      <div class="software-meta">Multi-agent RL · Distribution networks</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/Future-Power-Networks/MAPDN">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://arxiv.org/abs/2110.14300">Related paper</a>
-      
-    </div>
-  </article>
-
-  <article class="software-card" id="visual-power-grid" data-index="9" data-listing-priority-sort="11">
-    <div class="software-head">
-      <p class="software-title listing-title">Visual Power Grid</p>
-    </div>
-    <p class="software-description listing-description">Interactive Python visualisation of optimal power flow, state estimation, false-data injection attacks, and moving-target defence.</p>
-    
-      <div class="software-meta">Power-system cybersecurity · Interactive simulation</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/Visual-Power-Grid">GitHub</a>
-      
-      
-      
-      
-      <a class="software-action" href="https://ieeexplore.ieee.org/document/9905637">Related paper</a>
-      
-    </div>
-  </article>
-
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
-<section id="academic-utilities" class="level2">
-<h2 class="anchored" data-anchor-id="academic-utilities">Academic utilities</h2>
-<p>Small packages that make computational research and project planning easier.</p>
-<div id="listing-academic-utilities" class="quarto-listing quarto-listing-container-custom">
-<div class="software-grid list">
-
-  <article class="software-card" id="finalert" data-index="0" data-listing-priority-sort="5">
-    <div class="software-head">
-      <p class="software-title listing-title">Finalert</p>
-    </div>
-    <p class="software-description listing-description">Send progress, completion, and failure notifications for long-running Python jobs through messaging, email, or webhooks.</p>
-    
-      <div class="software-meta">Experiment monitoring · Python workflows</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/finalert">GitHub</a>
-      
-      <a class="software-action" href="https://pypi.org/project/finalert/">Install</a>
+      <a href="https://pypi.org/project/cvxpy-summary/" aria-label="Install: CVXPY Summary">Install</a>
       
       
       
@@ -682,91 +357,9 @@ No matching items
 No matching items
 </div>
 </div>
-</section>
-<section id="project-tools" class="level2">
-<h2 class="anchored" data-anchor-id="project-tools">Project tools</h2>
-<p>Standalone interactive tools and explorers developed alongside research and teaching projects.</p>
-<div id="listing-project-tools" class="quarto-listing quarto-listing-container-custom">
-<div class="software-grid list">
-
-  <article class="software-card" id="edge-ai-explorer" data-index="0" data-listing-priority-sort="1">
-    <div class="software-head">
-      <p class="software-title listing-title">Edge AI Inference Explorer</p>
-    </div>
-    <p class="software-description listing-description">Browser-based explorer for reasoning about uncertainty in end-user edge-AI inference. This is part of the DESNZ project EdgeAI at Inference</p>
-    
-      <div class="software-meta">Edge AI · Uncertainty · Interactive learning</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/EdgeAI-Inference-Explorer">GitHub</a>
-      
-      
-      
-      <a class="software-action" href="https://xuwkk.github.io/EdgeAI-Inference-Explorer/">Live demo</a>
-      
-      
-    </div>
-  </article>
-
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
-</section>
-<section id="teaching-tutorials" class="level2">
-<h2 class="anchored" data-anchor-id="teaching-tutorials">Teaching tutorials</h2>
-<p>Open coding tutorials and exercises designed for hands-on learning.</p>
-<div id="listing-teaching-tutorials" class="quarto-listing quarto-listing-container-custom">
-<div class="software-grid list">
-
-  <article class="software-card" id="neural-smallsignal-uc-tutorial" data-index="0" data-listing-priority-sort="1">
-    <div class="software-head">
-      <p class="software-title listing-title">Small-signal stability-constrained unit commitment tutorial</p>
-    </div>
-    <p class="software-description listing-description">Hands-on workflow for learning a small-signal stability surrogate and embedding it as mixed-integer constraints in a one-period unit commitment problem.</p>
-    
-      <div class="software-meta">3rd IBR summer school · Neural stability surrogates</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">GitHub</a>
-      
-      
-      
-      
-      
-      <a class="software-action" href="teaching/ibr-summer-school-2026.html">Related course</a>
-    </div>
-  </article>
-
-  <article class="software-card" id="intro2ml-tutorial" data-index="1" data-listing-priority-sort="4">
-    <div class="software-head">
-      <p class="software-title listing-title">Introduction to ML coding tutorial</p>
-    </div>
-    <p class="software-description listing-description">Hands-on examples covering SVMs, PCA, k-means, and zero-shot energy-price forecasting with Amazon Chronos.</p>
-    
-      <div class="software-meta">Python tutorial · MSc teaching</div>
-    
-    <div class="software-actions">
-      <a class="software-action" href="https://github.com/xuwkk/intro2ml-coding-tutorial">GitHub</a>
-      
-      
-      
-      
-      
-      <a class="software-action" href="teaching/ml-energy-systems.html">Related course</a>
-    </div>
-  </article>
-
-</div>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div>
 
 
 
-</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -789,13 +382,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

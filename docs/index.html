@@ -36,12 +36,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,9 +77,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors-html','listing-corresponding-author','listing-venue','listing-year','listing-group','listing-marker','listing-tone','listing-featured','listing-preprint','listing-codes','listing-paper','listing-code','listing-software','listing-testbed',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] }],
+      valueNames: ['listing-title','listing-authors-html','listing-corresponding-author','listing-venue','listing-year','listing-status','listing-group','listing-featured','listing-preprint','listing-codes','listing-paper','listing-code',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] }],
       
-      searchColumns: ["listing-title","listing-authors-html","listing-corresponding-author","listing-venue","listing-year","listing-group","listing-marker","listing-tone","listing-featured","listing-preprint","listing-codes","listing-paper","listing-code","listing-software","listing-testbed"],
+      searchColumns: ["listing-title","listing-authors-html","listing-corresponding-author","listing-venue","listing-year","listing-status","listing-group","listing-featured","listing-preprint","listing-codes","listing-paper","listing-code"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -106,9 +105,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-id','listing-title','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-documentation','listing-install','listing-application','listing-marker','listing-tone','listing-paper','listing-course',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
+      valueNames: ['listing-id','listing-title','listing-home-summary','listing-description','listing-context','listing-group','listing-priority','listing-featured','listing-repository','listing-documentation','listing-install','listing-application',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
       
-      searchColumns: ["listing-id","listing-title","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-documentation","listing-install","listing-application","listing-marker","listing-tone","listing-paper","listing-course"],
+      searchColumns: ["listing-id","listing-title","listing-home-summary","listing-description","listing-context","listing-group","listing-priority","listing-featured","listing-repository","listing-documentation","listing-install","listing-application"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -134,9 +133,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-status','listing-priority','listing-details','listing-notes','listing-tutorial',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
+      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-group','listing-featured','listing-priority','listing-details','listing-id','listing-description','listing-activities','listing-resources','listing-detail-meta','listing-material-cards',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
       
-      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-status","listing-priority","listing-details","listing-notes","listing-tutorial"],
+      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-group","listing-featured","listing-priority","listing-details","listing-id","listing-description","listing-activities","listing-resources","listing-detail-meta","listing-material-cards"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -162,10 +161,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-category','listing-text',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-title','listing-home-title','listing-home-url','listing-date','listing-category','listing-text',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-date","listing-category","listing-text"],
+      searchColumns: ["listing-title","listing-home-title","listing-home-url","listing-date","listing-category","listing-text"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -225,13 +224,15 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles/site.css">
+<link rel="stylesheet" href="styles/academic.css">
+<link rel="stylesheet" href="styles/home.css">
 <meta property="og:title" content="Wangkun Xu">
-<meta property="og:description" content="Research in machine learning, optimisation, and power-system operation and control.">
 <meta property="og:image" content="https://xuwkk.github.io/wangkun_xu/images/photo.jpg">
 <meta property="og:site_name" content="Wangkun Xu">
+<meta property="og:image:alt" content="Portrait of Wangkun Xu">
 </head>
 
-<body class="nav-fixed home-page">
+<body class="nav-fixed academic-page home-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -318,382 +319,213 @@ window.Quarto = {
 </header>
 
 
-<div class="hero-shell">
-<div class="hero-photo">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/photo.jpg" class="img-fluid figure-img"></p>
-<figcaption>Portrait of Wangkun Xu</figcaption>
-</figure>
+<div class="home-hero">
+<div class="home-portrait">
+<img src="images/photo.jpg" alt="Portrait of Wangkun Xu" width="128" height="160">
 </div>
-</div>
-<section id="wangkun-xu" class="level1 hero-copy">
-<h1>Wangkun Xu</h1>
-<p class="hero-role">
-Research Associate · Imperial College London
+<div class="home-hero-copy">
+<div class="home-identity">
+<h1>
+Wangkun Xu
+</h1>
+<p class="home-role">
+Research Associate<br>Imperial College London
 </p>
-<p class="hero-summary">
-I develop learning and optimisation methods for efficient, robust, and secure power-system operation under high penetrations of renewable energy.
+</div>
+<p class="home-summary">
+I am a Research Associate in the Control and Power Research Group at Imperial College London. I work on machine learning and optimisation for power-system operation and control.
 </p>
-<div class="focus-strip" aria-label="Research areas">
-<p><span>Learning-augmented optimisation</span> <span>Decision-focused learning</span> <span>Power-system security</span> <span>System dynamics</span></p>
+<div class="home-contact" aria-label="Contact and profile links">
+<p><a href="mailto:wangkun.xu18@imperial.ac.uk">Email</a> <a href="https://scholar.google.com/citations?user=-RuGgBoAAAAJ&amp;hl=en">Google Scholar</a> <a href="https://github.com/xuwkk">GitHub</a> <a href="./about.html">About / CV</a></p>
 </div>
-<div class="action-row">
-<p><a class="action-link primary" href="https://profiles.imperial.ac.uk/wangkun.xu18">Imperial</a> <a class="action-link" href="https://scholar.google.com/citations?user=-RuGgBoAAAAJ&amp;hl=en">Scholar</a> <a class="action-link" href="https://github.com/xuwkk">GitHub</a> <a class="action-link" href="https://orcid.org/0000-0001-9811-2673">ORCID</a> <a class="action-link" href="https://www.linkedin.com/in/wangkun-xu/">LinkedIn</a> <a class="action-link" href="about.html">About / CV</a></p>
 </div>
-</section>
 </div>
-<div class="home-grid">
-<section id="selected-publications" class="level2 home-primary">
-<h2 class="anchored" data-anchor-id="selected-publications">Selected publications</h2>
-<p class="section-intro">
-Recent work spanning learning-augmented decision-making including efficient differentiable optimization for power system decision-focused learning and constraint learning for stability-constrained power system optimizations.
-</p>
+<div class="home-section">
+<div class="home-section-heading">
+<h2 id="selected-research">
+Selected publications
+</h2>
+<p><a class="home-more" href="./research.html">All publications</a></p>
+</div>
 <div id="listing-selected-publications" class="quarto-listing quarto-listing-container-custom">
-<div class="publication-list list">
+<!-- Keep Quarto's list hook for navigation and listing initialisation. -->
+<div class="home-research-list list">
 
-  <article class="publication-card" data-index="0" data-listing-year-sort="2026">
-    <div class="pub-visual tone-gold" aria-hidden="true">
+  
+  
+  
+  <article class="home-paper" data-publication-status="published" data-index="0" data-listing-year-sort="2026">
+    <p class="home-paper-venue"><strong>IEEE Transactions on Power Systems</strong>, <span class="listing-year">2026</span></p>
+    <h3 class="home-item-title listing-title">
       
-        <span>DiffAPQP</span>
+        <a href="https://ieeexplore.ieee.org/abstract/document/11593421/">Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-Dominated Power Systems</a>
       
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://arxiv.org/abs/2608.04189">Structured Differentiable Optimization for Efficient Decision-focused Learning in Power Systems</a>
-          
-        </p>
-        <span class="pub-year listing-year">2026</span>
-      </div>
+    </h3>
+    
+      <p class="home-paper-authors"><strong>Wangkun Xu</strong>, Hongyang Jia, Yi Wang, Ning Zhang, and Fei Teng</p>
+    
+    
+    
+    <div class="home-paper-links">
+      <a href="https://ieeexplore.ieee.org/abstract/document/11593421/" aria-label="Paper: Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-Dominated Power Systems">Paper</a>
+      <a href="https://arxiv.org/abs/2606.26446" aria-label="Preprint: Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-Dominated Power Systems">Preprint</a>
       
-      <p class="pub-authors listing-authors"><strong>Wangkun Xu</strong> and Fei Teng</p>
+        
+        <a href="https://github.com/xuwkk/icnn_constraint_learning" aria-label="Code: Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-Dominated Power Systems">Code</a>
       
-      <p class="pub-venue listing-venue">arXiv preprint arXiv:2608.04189</p>
-      
-      <div class="pub-actions">
-        
-        <a class="pub-action" href="https://arxiv.org/abs/2608.04189">Preprint</a>
-        
-          
-            <a class="pub-action" href="https://github.com/xuwkk/diffapqp_power_systems">Code · Power systems</a>
-          
-            <a class="pub-action" href="https://github.com/xuwkk/diffapqp">Code · DiffAPQP</a>
-          
-        
-        
-        
-        
-        
-      </div>
     </div>
   </article>
 
-  <article class="publication-card" data-index="1" data-listing-year-sort="2026">
-    <div class="pub-visual tone-gold" aria-hidden="true">
+  
+  
+  
+  <article class="home-paper" data-publication-status="published" data-index="1" data-listing-year-sort="2026">
+    <p class="home-paper-venue"><strong>IEEE Transactions on Power Systems</strong>, <span class="listing-year">2026</span></p>
+    <h3 class="home-item-title listing-title">
       
-        <span>ICNN</span>
+        <a href="https://ieeexplore.ieee.org/abstract/document/11663065">Learning-Augmented Power System Operations: A Unified Optimization View</a>
       
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://ieeexplore.ieee.org/abstract/document/11593421/">Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-Dominated Power Systems</a>
-          
-        </p>
-        <span class="pub-year listing-year">2026</span>
-      </div>
+    </h3>
+    
+      <p class="home-paper-authors"><strong>Wangkun Xu</strong>, Zhongda Chu, and Fei Teng</p>
+    
+    
+    
+    <div class="home-paper-links">
+      <a href="https://ieeexplore.ieee.org/abstract/document/11663065" aria-label="Paper: Learning-Augmented Power System Operations: A Unified Optimization View">Paper</a>
+      <a href="https://arxiv.org/abs/2505.05203" aria-label="Preprint: Learning-Augmented Power System Operations: A Unified Optimization View">Preprint</a>
       
-      <p class="pub-authors listing-authors"><strong>Wangkun Xu</strong>, Hongyang Jia, Yi Wang, Ning Zhang, and Fei Teng</p>
+        
+        <a href="https://github.com/xuwkk/lapso_exp" aria-label="Code: Learning-Augmented Power System Operations: A Unified Optimization View">Code</a>
       
-      <p class="pub-venue listing-venue">IEEE Transactions on Power Systems</p>
-      
-      <div class="pub-actions">
-        <a class="pub-action" href="https://ieeexplore.ieee.org/abstract/document/11593421/">Paper</a>
-        <a class="pub-action" href="https://arxiv.org/abs/2606.26446">Preprint</a>
-        
-          <a class="pub-action" href="https://github.com/xuwkk/icnn_constraint_learning">Code</a>
-        
-        
-        
-        
-        
-      </div>
     </div>
   </article>
 
-  <article class="publication-card" data-index="2" data-listing-year-sort="2026">
-    <div class="pub-visual tone-navy" aria-hidden="true">
+  
+  
+  
+  <article class="home-paper" data-publication-status="preprint" data-index="2" data-listing-year-sort="2026">
+    <p class="home-paper-venue">arXiv preprint, <span class="listing-year">2026</span></p>
+    <h3 class="home-item-title listing-title">
       
-        <span>FLOW-PCE</span>
+        <a href="https://arxiv.org/abs/2608.04189">Structured Differentiable Optimization for Efficient Decision-focused Learning in Power Systems</a>
       
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://arxiv.org/abs/2603.20472">Flow-based Polynomial Chaos Expansion for Uncertainty Quantification in Power System Dynamic Simulation</a>
-          
-        </p>
-        <span class="pub-year listing-year">2026</span>
-      </div>
+    </h3>
+    
+      <p class="home-paper-authors"><strong>Wangkun Xu</strong> and Fei Teng</p>
+    
+    
+    
+    <div class="home-paper-links">
       
-      <p class="pub-authors listing-authors">Le Fang, <strong>Wangkun Xu</strong><sup class="pub-corresponding-marker" title="Corresponding author" aria-label=" corresponding author">*</sup>, and Fei Teng</p>
+      <a href="https://arxiv.org/abs/2608.04189" aria-label="Preprint: Structured Differentiable Optimization for Efficient Decision-focused Learning in Power Systems">Preprint</a>
       
-        <p class="pub-corresponding">* Corresponding author</p>
+        
+        <a href="https://github.com/xuwkk/diffapqp_power_systems" aria-label="Code: Structured Differentiable Optimization for Efficient Decision-focused Learning in Power Systems">Code</a>
       
-      <p class="pub-venue listing-venue">arXiv preprint arXiv:2603.20472</p>
-      
-      <div class="pub-actions">
-        
-        <a class="pub-action" href="https://arxiv.org/abs/2603.20472">Preprint</a>
-        
-        
-        
-        
-        
-      </div>
-    </div>
-  </article>
-
-  <article class="publication-card" data-index="3" data-listing-year-sort="2026">
-    <div class="pub-visual tone-gold" aria-hidden="true">
-      
-        <span>LAPSO</span>
-      
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://ieeexplore.ieee.org/abstract/document/11663065">Learning-Augmented Power System Operations: A Unified Optimization View</a>
-          
-        </p>
-        <span class="pub-year listing-year">2026</span>
-      </div>
-      
-      <p class="pub-authors listing-authors"><strong>Wangkun Xu</strong>, Zhongda Chu, and Fei Teng</p>
-      
-      <p class="pub-venue listing-venue">IEEE Transactions on Power Systems</p>
-      
-      <div class="pub-actions">
-        <a class="pub-action" href="https://ieeexplore.ieee.org/abstract/document/11663065">Paper</a>
-        <a class="pub-action" href="https://arxiv.org/abs/2505.05203">Preprint</a>
-        
-          <a class="pub-action" href="https://github.com/xuwkk/lapso_exp">Code</a>
-        
-        
-        
-        
-        <a class="pub-action" href="software.html#lapso">Software</a>
-      </div>
     </div>
   </article>
 
 </div>
+
 <div class="listing-no-matching d-none">
 No matching items
 </div>
 </div>
-<p class="section-link">
-<a href="./research.html">View all publications →</a>
-</p>
-</section>
-<section id="latest-news" class="level2 home-aside">
-<h2 class="anchored" data-anchor-id="latest-news">Latest news</h2>
+</div>
+<div class="home-section">
+<div class="home-section-heading">
+<h2 id="news">
+News
+</h2>
+<p><a class="home-more" href="./news.html">All news</a></p>
+</div>
 <div id="listing-latest-news" class="quarto-listing quarto-listing-container-custom">
-<div class="news-list list">
+<!-- Static homepage excerpt: omit .list to avoid archive pagination initialization. -->
+<div class="home-news-list">
 
-  <article class="news-item" data-index="0" data-listing-date-sort="1788303600000">
-    <div class="news-meta">
-      <time class="news-date listing-date" datetime="2026-09-02">2026-09-02</time>
-      <span class="news-category listing-category">Teaching</span>
-    </div>
-    <p class="news-copy listing-title">Delivered the guest lecture <em>An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization</em> at the University of Strathclyde, Glasgow. <a href="teaching/ibr-summer-school-2026.html">Course details</a>.</p>
+  
+  
+  <article class="home-news-item" data-index="0" data-listing-date-sort="1788303600000">
+    <time class="home-news-date listing-date" datetime="2026-09-02">2 Sept 2026</time>
+    <p class="home-news-title listing-title"><a href="teaching/ibr-summer-school-2026.html">Lecture at the IBR-Dominated Power Systems Summer School</a></p>
   </article>
+  
 
-  <article class="news-item" data-index="1" data-listing-date-sort="1788303600000">
-    <div class="news-meta">
-      <time class="news-date listing-date" datetime="2026-09-02">2026-09-02</time>
-      <span class="news-category listing-category">Software</span>
-    </div>
-    <p class="news-copy listing-title">Open-sourced NCET, a toolbox for embedding neural stability surrogates in stability-constrained optimization. <a href="https://github.com/xuwkk/NCET">NCET package</a>.</p>
+  
+  
+  <article class="home-news-item" data-index="1" data-listing-date-sort="1788303600000">
+    <time class="home-news-date listing-date visually-hidden" datetime="2026-09-02">2 Sept 2026</time>
+    <p class="home-news-title listing-title"><a href="https://github.com/xuwkk/NCET">NCET open-source release</a></p>
   </article>
+  
 
-  <article class="news-item" data-index="2" data-listing-date-sort="1788303600000">
-    <div class="news-meta">
-      <time class="news-date listing-date" datetime="2026-09-02">2026-09-02</time>
-      <span class="news-category listing-category">Paper</span>
-    </div>
-    <p class="news-copy listing-title"><a href="https://ieeexplore.ieee.org/abstract/document/11663065">Paper</a> · <a href="https://arxiv.org/abs/2505.05203">Preprint</a>.</p>
+  
+  
+  <article class="home-news-item" data-index="2" data-listing-date-sort="1788303600000">
+    <time class="home-news-date listing-date visually-hidden" datetime="2026-09-02">2 Sept 2026</time>
+    <p class="home-news-title listing-title"><a href="https://ieeexplore.ieee.org/abstract/document/11663065">Learning-augmented power systems paper accepted by IEEE TPWRS</a></p>
   </article>
-
-  <article class="news-item" data-index="3" data-listing-date-sort="1787871600000">
-    <div class="news-meta">
-      <time class="news-date listing-date" datetime="2026-08-28">2026-08-28</time>
-      <span class="news-category listing-category">Event</span>
-    </div>
-    <p class="news-copy listing-title">Presented <em>Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-dominated Power Systems</em>.</p>
-  </article>
-
-  <article class="news-item" data-index="4" data-listing-date-sort="1786057200000">
-    <div class="news-meta">
-      <time class="news-date listing-date" datetime="2026-08-07">2026-08-07</time>
-      <span class="news-category listing-category">Event</span>
-    </div>
-    <p class="news-copy listing-title">Presented <em>Structured Differentiable Optimization for Efficient Decision-Focused Learning in Power Systems</em> at the EPICS Bimonthly Meeting, covering theory, software, and IEEE 118-bus evidence. <a href="material/research/20260806-diffapqp_presentation.pdf">Slides</a>.</p>
-  </article>
-
-  <article class="news-item" data-index="5" data-listing-date-sort="1785538800000">
-    <div class="news-meta">
-      <time class="news-date listing-date" datetime="2026-08-01">2026-08-01</time>
-      <span class="news-category listing-category">Paper</span>
-    </div>
-    <p class="news-copy listing-title"><a href="https://ieeexplore.ieee.org/abstract/document/11593421">Paper</a> · <a href="https://arxiv.org/abs/2606.26446">Preprint</a>.</p>
-  </article>
+  
 
 </div>
 <div class="listing-no-matching d-none">
 No matching items
 </div>
 </div>
-<p class="section-link">
-<a href="./news.html">All news →</a>
-</p>
-</section>
 </div>
-<section id="featured-software" class="level2 home-section">
-<h2 class="anchored" data-anchor-id="featured-software">Featured software</h2>
-<p class="section-intro">
-Reusable scientific packages, research implementations, and open teaching resources.
-</p>
+<div class="home-section">
+<div class="home-section-heading">
+<h2 id="selected-software">
+Software
+</h2>
+<p><a class="home-more" href="./software.html">All software</a></p>
+</div>
 <div id="listing-featured-software" class="quarto-listing quarto-listing-container-custom">
-<div class="publication-list featured-software-list list">
+<div class="home-software-list list">
 
   
-  
-  
-  <article class="publication-card software-feature-card" data-index="0" data-listing-priority-sort="1">
-    <div class="pub-visual tone-teal" aria-hidden="true">
-      <span>NCET</span>
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://xuwkk.github.io/NCET/">NCET</a>
-          
-        </p>
-      </div>
-      <p class="pub-authors listing-description">NCET (Neural-network Constraint Embedding Toolkit) converts supported PyTorch neural networks into exact mixed-integer linear constraints compiled by CVXPY.</p>
+  <article class="home-project home-software-project" data-index="0" data-listing-priority-sort="1">
+    <h3 class="home-item-title listing-title">
       
-        <p class="software-feature-context">Neural stability surrogates · Stability-constrained optimization</p>
+        <a href="https://xuwkk.github.io/NCET/">NCET</a>
       
-      <div class="pub-actions">
-        <a class="pub-action" href="https://github.com/xuwkk/NCET">GitHub</a>
-        <a class="pub-action" href="https://xuwkk.github.io/NCET/">Documentation</a>
-        <a class="pub-action" href="https://pypi.org/project/ncet/">Install</a>
-        <a class="pub-action" href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">Application</a>
-        
-        
-        
-      </div>
-    </div>
+    </h3>
+    <p class="home-item-summary">Neural-network Constraint Embedding Toolkit</p>
+    <a class="home-source-link" href="https://github.com/xuwkk/NCET" aria-label="Code: NCET">Code</a>
   </article>
 
   
-  
-  
-  <article class="publication-card software-feature-card" data-index="1" data-listing-priority-sort="2">
-    <div class="pub-visual tone-gold" aria-hidden="true">
-      <span>APQP</span>
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://xuwkk.github.io/diffapqp/">DiffAPQP</a>
-          
-        </p>
-      </div>
-      <p class="pub-authors listing-description">Differentiable PyTorch layers for affine-parametric quadratic and linear programs expressed directly in CVXPY.</p>
+  <article class="home-project home-software-project" data-index="1" data-listing-priority-sort="2">
+    <h3 class="home-item-title listing-title">
       
-        <p class="software-feature-context">Differentiable optimisation · Decision-focused learning</p>
+        <a href="https://xuwkk.github.io/diffapqp/">DiffAPQP</a>
       
-      <div class="pub-actions">
-        <a class="pub-action" href="https://github.com/xuwkk/diffapqp">GitHub</a>
-        <a class="pub-action" href="https://xuwkk.github.io/diffapqp/">Documentation</a>
-        <a class="pub-action" href="https://pypi.org/project/diffapqp/">Install</a>
-        <a class="pub-action" href="https://github.com/xuwkk/diffapqp_power_systems">Application</a>
-        
-        
-        
-      </div>
-    </div>
+    </h3>
+    <p class="home-item-summary">Differentiable PyTorch layers for CVXPY quadratic and linear programs</p>
+    <a class="home-source-link" href="https://github.com/xuwkk/diffapqp" aria-label="Code: DiffAPQP">Code</a>
   </article>
 
   
-  
-  
-  <article class="publication-card software-feature-card" data-index="2" data-listing-priority-sort="3">
-    <div class="pub-visual tone-teal" aria-hidden="true">
-      <span>GRID</span>
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://xuwkk.github.io/gridforge/">GridForge</a>
-          
-        </p>
-      </div>
-      <p class="pub-authors listing-description">Build optimisation-ready power-system cases with profile dataset from PYPOWER or MATPOWER grids, YAML configurations, and bus-level time-series data.</p>
+  <article class="home-project home-software-project" data-index="2" data-listing-priority-sort="3">
+    <h3 class="home-item-title listing-title">
       
-        <p class="software-feature-context">Power-system testbeds · Data pipelines · CVXPY</p>
+        <a href="https://xuwkk.github.io/gridforge/">GridForge</a>
       
-      <div class="pub-actions">
-        <a class="pub-action" href="https://github.com/xuwkk/gridforge">GitHub</a>
-        <a class="pub-action" href="https://xuwkk.github.io/gridforge/">Documentation</a>
-        <a class="pub-action" href="https://pypi.org/project/powergridforge/">Install</a>
-        
-        
-        
-        
-      </div>
-    </div>
+    </h3>
+    <p class="home-item-summary">Build optimisation-ready power-system cases with profile dataset from PYPOWER or MATPOWER grids, YAML configurations, and bus-level time-series data.</p>
+    <a class="home-source-link" href="https://github.com/xuwkk/gridforge" aria-label="Code: GridForge">Code</a>
   </article>
 
   
-  
-  
-  <article class="publication-card software-feature-card" data-index="3" data-listing-priority-sort="4">
-    <div class="pub-visual tone-red" aria-hidden="true">
-      <span>ML</span>
-    </div>
-    <div class="pub-body">
-      <div class="pub-topline">
-        <p class="pub-title listing-title">
-          
-            <a href="https://github.com/xuwkk/intro2ml-coding-tutorial">Introduction to ML coding tutorial</a>
-          
-        </p>
-      </div>
-      <p class="pub-authors listing-description">Hands-on examples covering SVMs, PCA, k-means, and zero-shot energy-price forecasting with Amazon Chronos.</p>
+  <article class="home-project home-software-project" data-index="3" data-listing-priority-sort="4">
+    <h3 class="home-item-title listing-title">
       
-        <p class="software-feature-context">Python tutorial · MSc teaching</p>
+        <a href="https://github.com/xuwkk/GridDataPool#coverage">Grid Data Pool</a>
       
-      <div class="pub-actions">
-        <a class="pub-action" href="https://github.com/xuwkk/intro2ml-coding-tutorial">GitHub</a>
-        
-        
-        
-        
-        
-        <a class="pub-action" href="teaching/ml-energy-systems.html">Related course</a>
-      </div>
-    </div>
+    </h3>
+    <p class="home-item-summary">Reproducible datasets linking power-grid models with geographically matched operating profiles and weather data for optimisation and machine-learning research.</p>
+    <a class="home-source-link" href="https://github.com/xuwkk/GridDataPool" aria-label="Code: Grid Data Pool">Code</a>
   </article>
 
 </div>
@@ -701,47 +533,27 @@ Reusable scientific packages, research implementations, and open teaching resour
 No matching items
 </div>
 </div>
-<p class="section-link">
-<a href="./software.html">Explore all software →</a>
-</p>
-</section>
-<section id="current-teaching" class="level2 home-section">
-<h2 class="anchored" data-anchor-id="current-teaching">Current teaching</h2>
+</div>
+<div class="home-section home-teaching">
+<div class="home-section-heading">
+<h2 id="teaching">
+Teaching
+</h2>
+<p><a class="home-more" href="./teaching.html">All teaching</a></p>
+</div>
 <div id="listing-current-teaching" class="quarto-listing quarto-listing-container-custom">
-<div class="course-list list">
+<div class="home-course-list list">
 
-  <article class="course-card" data-index="0" data-listing-priority-sort="1">
-    <div>
-      <p class="course-code listing-code">ELEC97077 · Smart Grid Technology</p>
-      <p class="course-title listing-title"><a href="teaching/ml4ps.html">Machine Learning and Data Science for Power Systems</a></p>
-      <p class="course-meta">MSc Future Power Networks · Department of Electrical and Electronic Engineering, Imperial College London</p>
-      <p class="course-role">Guest Lecturer · Lecturing, coursework, demonstrations, tutorials, and marking · 5 hours of lectures + 1-hour tutorial</p>
-    </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2024–2026</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/ml4ps.html">Details</a>
-        <a class="course-action" href="material/teaching/elec97077/ELEC97077_ML4PS_LectureNote_2526.pdf">Notes</a>
-        
-      </div>
-    </div>
+  <article class="home-project" data-index="0" data-listing-priority-sort="1">
+    <h3 class="home-item-title listing-title">
+      <a href="teaching/ml4ps.html">Machine Learning and Data Science for Power Systems</a>
+    </h3>
   </article>
 
-  <article class="course-card" data-index="1" data-listing-priority-sort="2">
-    <div>
-      <p class="course-code listing-code">MECH70039 · Data Science and Digitalisation</p>
-      <p class="course-title listing-title"><a href="teaching/ml-energy-systems.html">Introduction to Machine Learning for Energy Systems</a></p>
-      <p class="course-meta">MSc Sustainable Energy Futures · Energy Futures Lab, Imperial College London</p>
-      <p class="course-role">Guest Lecturer · Lecture and hands-on tutorial · 2-hour lecture + 2-hour tutorial</p>
-    </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2025–2026</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/ml-energy-systems.html">Details</a>
-        <a class="course-action" href="material/teaching/mech70039/MECH70039_Intro2ML_2526.pdf">Notes</a>
-        <a class="course-action" href="https://github.com/xuwkk/intro2ml-coding-tutorial">Tutorial</a>
-      </div>
-    </div>
+  <article class="home-project" data-index="1" data-listing-priority-sort="2">
+    <h3 class="home-item-title listing-title">
+      <a href="teaching/ml-energy-systems.html">Introduction to Machine Learning for Energy Systems</a>
+    </h3>
   </article>
 
 </div>
@@ -749,10 +561,7 @@ No matching items
 No matching items
 </div>
 </div>
-<p class="section-link">
-<a href="./teaching.html">Teaching and course materials →</a>
-</p>
-</section>
+</div>
 
 
 
@@ -778,13 +587,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

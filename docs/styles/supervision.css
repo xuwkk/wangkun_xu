@@ -1,0 +1,61 @@
+/* Supervision layout. Shared academic typography and navigation: academic.css. */
+.supervision-page main > section.level2 { margin-top: 2.5rem; }
+.supervision-page h2 {
+  margin: 0 0 1.1rem;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+.supervision-page .supervision-card {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.supervision-page .supervision-card + .supervision-card { margin-top: 1.8rem; }
+.supervision-page .supervision-card h3 {
+  margin: 0 0 0.35rem;
+  font-family: inherit;
+  font-size: 1.06rem;
+  font-weight: 400;
+  line-height: 1.48;
+  letter-spacing: normal;
+}
+.supervision-page .supervision-card p,
+.supervision-page .supervision-card ol {
+  margin: 0.4rem 0 0;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+.supervision-page .supervision-card p > strong:only-child {
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.supervision-page .supervision-card ol {
+  padding-left: 1.4rem;
+  margin-top: 0.9rem;
+}
+.supervision-page .supervision-card li + li { margin-top: 0.8rem; }
+.supervision-page .supervision-card li::marker {
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+}
+.supervision-page .supervision-card li strong { font-weight: 600; }
+
+@media (max-width: 575.98px) {
+
+  .supervision-page h2 { font-size: 1.3rem; }
+}
+@media print {
+  .supervision-page .supervision-card { break-inside: avoid; }
+}

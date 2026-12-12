@@ -1,0 +1,87 @@
+/* About layout. Shared academic typography and navigation: academic.css. */
+.about-page main strong { font-weight: 600; }
+
+.about-page main > section.level2 { margin-top: 2.5rem; }
+.about-page h2 {
+  margin: 0 0 1.1rem;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+.about-page .cv-summary {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0;
+}
+.about-page .cv-summary > div { min-width: 0; }
+.about-page .cv-summary > div > p:last-child { margin-bottom: 0; }
+.about-page .cv-facts {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 0.5rem 1.2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--academic-sans);
+}
+.about-page .cv-facts p {
+  margin: 0;
+  color: var(--wx-muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.about-page .cv-facts strong { color: var(--wx-ink); font-weight: 400; }
+.about-page .cv-facts a { overflow-wrap: anywhere; }
+.about-page .cv-list { gap: 1.5rem; }
+.about-page .cv-item {
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: start;
+  padding: 0;
+  border: 0;
+}
+.about-page .cv-item > div { min-width: 0; }
+.about-page .cv-item p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+.about-page .cv-item .cv-date,
+.about-page .cv-item .cv-date p {
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+.about-page .cv-detail {
+  margin-top: 0.35rem;
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.about-page section.level2 > ul {
+  padding-left: 1.2rem;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+.about-page section.level2 > ul > li + li { margin-top: 0.7rem; }
+.about-page section.level2 > ul > li::marker { color: var(--wx-muted); }
+
+@media (max-width: 575.98px) {
+
+  .about-page h2 { font-size: 1.3rem; }
+  .about-page .cv-facts { grid-template-columns: minmax(0, 1fr); gap: 0.3rem; }
+  .about-page .cv-facts p:nth-child(2n + 3) { margin-top: 0.65rem; }
+  .about-page .cv-item { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+}
+@media print {
+  .about-page .cv-item { break-inside: avoid; }
+}

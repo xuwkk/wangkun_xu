@@ -1,0 +1,68 @@
+/* Software layout. Shared academic typography and navigation: academic.css. */
+.software-page main > section.level2 { margin-top: 2.5rem; }
+.software-page h2 {
+  margin: 0 0 0.65rem;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+.software-page section.level2 > p {
+  margin: 0 0 1.4rem;
+  color: var(--wx-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+.software-page .quarto-listing { margin: 0; padding: 0; }
+.software-page .software-project-list { display: grid; gap: 1.8rem; }
+.software-page .software-project { min-width: 0; }
+.software-page .software-project-title {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.06rem;
+  font-weight: 400;
+  line-height: 1.48;
+  letter-spacing: normal;
+}
+.software-page .software-project-title a { color: var(--wx-ink); text-decoration: none; }
+.software-page .software-project-title a:hover { color: var(--wx-navy); text-decoration: underline; }
+.software-page .software-project-description {
+  margin: 0.35rem 0 0;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+.software-page .software-project-context {
+  margin: 0.4rem 0 0;
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.software-page .software-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-top: 0.25rem;
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+.software-page .software-project-links:empty { display: none; }
+
+@media (max-width: 575.98px) {
+
+  .software-page h2 { font-size: 1.3rem; }
+}
+@media (pointer: coarse) {
+  .software-page .software-project-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+@media print {
+  .software-page .software-project { break-inside: avoid; }
+}

@@ -36,12 +36,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,10 +77,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-category','listing-text',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-title','listing-home-title','listing-home-url','listing-date','listing-category','listing-text',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-date","listing-category","listing-text"],
+      searchColumns: ["listing-title","listing-home-title","listing-home-url","listing-date","listing-category","listing-text"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -141,12 +140,14 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles/site.css">
+<link rel="stylesheet" href="styles/academic.css">
+<link rel="stylesheet" href="styles/news.css">
 <meta property="og:title" content="News – Wangkun Xu">
 <meta property="og:description" content="Research, teaching, awards, and academic updates.">
 <meta property="og:site_name" content="Wangkun Xu">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed academic-page news-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -247,7 +248,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-09-02">2026-09-02</time>
       <span class="news-category listing-category">Teaching</span>
     </div>
-    <p class="news-copy listing-title">Delivered the guest lecture <em>An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization</em> at the University of Strathclyde, Glasgow. <a href="teaching/ibr-summer-school-2026.html">Course details</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Lecture at the 3rd International Summer School on IBR-Dominated Power Systems</h2>
+      <p class="news-copy listing-text">Delivered the guest lecture <em>An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization</em> at the University of Strathclyde, Glasgow. <a href="teaching/ibr-summer-school-2026.html">Course details</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="1" data-listing-date-sort="1788303600000">
@@ -255,7 +259,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-09-02">2026-09-02</time>
       <span class="news-category listing-category">Software</span>
     </div>
-    <p class="news-copy listing-title">Open-sourced NCET, a toolbox for embedding neural stability surrogates in stability-constrained optimization. <a href="https://github.com/xuwkk/NCET">NCET package</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">NCET (Neural-network Constraint Embedding Toolkit) open-source release</h2>
+      <p class="news-copy listing-text">Open-sourced NCET, a toolbox for embedding neural stability surrogates in stability-constrained optimization. <a href="https://github.com/xuwkk/NCET">NCET package</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="2" data-listing-date-sort="1788303600000">
@@ -263,7 +270,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-09-02">2026-09-02</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title"><a href="https://ieeexplore.ieee.org/abstract/document/11663065">Paper</a> · <a href="https://arxiv.org/abs/2505.05203">Preprint</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Learning-Augmented Power System Operations: A Unified Optimization View accepted by IEEE TPWRS</h2>
+      <p class="news-copy listing-text"><a href="https://ieeexplore.ieee.org/abstract/document/11663065">Paper</a> · <a href="https://arxiv.org/abs/2505.05203">Preprint</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="3" data-listing-date-sort="1787871600000">
@@ -271,7 +281,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-08-28">2026-08-28</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Presented <em>Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-dominated Power Systems</em>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Presenting at Imperial-Tsinghua Joint Research Center Annual Meeting</h2>
+      <p class="news-copy listing-text">Presented <em>Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-dominated Power Systems</em>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="4" data-listing-date-sort="1786057200000">
@@ -279,7 +292,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-08-07">2026-08-07</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Presented <em>Structured Differentiable Optimization for Efficient Decision-Focused Learning in Power Systems</em> at the EPICS Bimonthly Meeting, covering theory, software, and IEEE 118-bus evidence. <a href="material/research/20260806-diffapqp_presentation.pdf">Slides</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">DiffAPQP presentation at the EPICS Bimonthly Meeting</h2>
+      <p class="news-copy listing-text">Presented <em>Structured Differentiable Optimization for Efficient Decision-Focused Learning in Power Systems</em> at the EPICS Bimonthly Meeting, covering theory, software, and IEEE 118-bus evidence. <a href="material/research/20260806-diffapqp_presentation.pdf">Slides</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="5" data-listing-date-sort="1785538800000">
@@ -287,7 +303,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-08-01">2026-08-01</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title"><a href="https://ieeexplore.ieee.org/abstract/document/11593421">Paper</a> · <a href="https://arxiv.org/abs/2606.26446">Preprint</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Input Convex Neural Network as a Surrogate in Stability-Constrained Optimization for IBR-Dominated Power Systems accepted by IEEE TPWRS</h2>
+      <p class="news-copy listing-text"><a href="https://ieeexplore.ieee.org/abstract/document/11593421">Paper</a> · <a href="https://arxiv.org/abs/2606.26446">Preprint</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="6" data-listing-date-sort="1785538800000">
@@ -295,7 +314,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-08-01">2026-08-01</time>
       <span class="news-category listing-category">Software</span>
     </div>
-    <p class="news-copy listing-title">Open-sourced DiffAPQP and the accompanying power-system experiments for <em>Structured Differentiable Optimization for Efficient Decision-focused Learning in Power Systems</em>. <a href="https://github.com/xuwkk/diffapqp">DiffAPQP package</a> · <a href="https://github.com/xuwkk/diffapqp_power_systems">Power-system experiments</a> · <a href="https://arxiv.org/abs/2608.04189">Preprint</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">DiffAPQP open-source release</h2>
+      <p class="news-copy listing-text">Open-sourced DiffAPQP and the accompanying power-system experiments for <em>Structured Differentiable Optimization for Efficient Decision-focused Learning in Power Systems</em>. <a href="https://github.com/xuwkk/diffapqp">DiffAPQP package</a> · <a href="https://github.com/xuwkk/diffapqp_power_systems">Power-system experiments</a> · <a href="https://arxiv.org/abs/2608.04189">Preprint</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="7" data-listing-date-sort="1785538800000">
@@ -303,7 +325,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-08-01">2026-08-01</time>
       <span class="news-category listing-category">Teaching</span>
     </div>
-    <p class="news-copy listing-title">Delivered the guest lecture <em>Introduction to Machine Learning (with Examples in Power Systems)</em> for 2026 Imperial Summer School on sustainability. <a href="teaching/summer-school-2026.html">Course details</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Guest lecture for 2026 Imperial College Summer School</h2>
+      <p class="news-copy listing-text">Delivered the guest lecture <em>Introduction to Machine Learning (with Examples in Power Systems)</em> for 2026 Imperial Summer School on sustainability. <a href="teaching/summer-school-2026.html">Course details</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="8" data-listing-date-sort="1785538800000">
@@ -311,7 +336,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-08-01">2026-08-01</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title">Our paper <em>Qubit-Efficient Quantum Annealing for Stochastic Unit Commitment</em> was accepted for publication in <em>IEEE Transactions on Power Systems</em>. <a href="https://ieeexplore.ieee.org/abstract/document/11575095">Paper</a> · <a href="https://arxiv.org/abs/2502.15917">Preprint</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Quantum unit-commitment paper accepted</h2>
+      <p class="news-copy listing-text">Our paper <em>Qubit-Efficient Quantum Annealing for Stochastic Unit Commitment</em> was accepted for publication in <em>IEEE Transactions on Power Systems</em>. <a href="https://ieeexplore.ieee.org/abstract/document/11575095">Paper</a> · <a href="https://arxiv.org/abs/2502.15917">Preprint</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="9" data-listing-date-sort="1772064000000">
@@ -319,7 +347,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2026-02-26">2026-02-26</time>
       <span class="news-category listing-category">Teaching</span>
     </div>
-    <p class="news-copy listing-title">Delivered the guest lecture <em>Introduction to Machine Learning (with Applications in Energy Systems)</em> for MECH70039 at Energy Futures Lab, Imperial College London. <a href="teaching/ml-energy-systems.html">Course details</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Guest lecture for MSc Sustainable Energy Futures</h2>
+      <p class="news-copy listing-text">Delivered the guest lecture <em>Introduction to Machine Learning (with Applications in Energy Systems)</em> for MECH70039 at Energy Futures Lab, Imperial College London. <a href="teaching/ml-energy-systems.html">Course details</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="10" data-listing-date-sort="1764547200000">
@@ -327,7 +358,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-12-01">2025-12-01</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title"><em>Assessing Land Eligibility for Solar Photovoltaic Deployment in the UK</em>, led by MSc students from Energy Futures Lab, was published at IEEE UPEC 2025. <a href="https://ieeexplore.ieee.org/document/11279812">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">UPEC paper published</h2>
+      <p class="news-copy listing-text"><em>Assessing Land Eligibility for Solar Photovoltaic Deployment in the UK</em>, led by MSc students from Energy Futures Lab, was published at IEEE UPEC 2025. <a href="https://ieeexplore.ieee.org/document/11279812">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="11" data-listing-date-sort="1762905600000">
@@ -335,7 +369,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-11-12">2025-11-12</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Presented <em>Both Data and Physics Matter, But How to Integrate Is a Problem!</em> at the Department of Electrical and Electronic Engineering's Gabor Lecture. <a href="material/research/20251020-Gabor.pdf">Poster</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Gabor Lecture presentation</h2>
+      <p class="news-copy listing-text">Presented <em>Both Data and Physics Matter, But How to Integrate Is a Problem!</em> at the Department of Electrical and Electronic Engineering's Gabor Lecture. <a href="material/research/20251020-Gabor.pdf">Poster</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="12" data-listing-date-sort="1756681200000">
@@ -343,7 +380,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-09-01">2025-09-01</time>
       <span class="news-category listing-category">Award</span>
     </div>
-    <p class="news-copy listing-title">Received the Best Poster Award at the 2nd International Summer School on IBR-Dominated Power Systems, hosted by Tsinghua University in Beijing.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Best Poster Award</h2>
+      <p class="news-copy listing-text">Received the Best Poster Award at the 2nd International Summer School on IBR-Dominated Power Systems, hosted by Tsinghua University in Beijing.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="13" data-listing-date-sort="1756681200000">
@@ -351,7 +391,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-09-01">2025-09-01</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Completed the 2nd International Summer School on IBR-Dominated Power Systems, organised by Imperial College London and Tsinghua University.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">IBR-dominated power systems summer school</h2>
+      <p class="news-copy listing-text">Completed the 2nd International Summer School on IBR-Dominated Power Systems, organised by Imperial College London and Tsinghua University.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="14" data-listing-date-sort="1756681200000">
@@ -359,7 +402,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-09-01">2025-09-01</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Presented <em>On the Incorporation of Stability Constraints into Sequential Operational Scheduling</em> at the 2nd International Summer School on IBR-Dominated Power Systems.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Stability-constrained scheduling presentation</h2>
+      <p class="news-copy listing-text">Presented <em>On the Incorporation of Stability Constraints into Sequential Operational Scheduling</em> at the 2nd International Summer School on IBR-Dominated Power Systems.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="15" data-listing-date-sort="1755212400000">
@@ -367,7 +413,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-08-15">2025-08-15</time>
       <span class="news-category listing-category">Career</span>
     </div>
-    <p class="news-copy listing-title">Began a two-month visiting scholarship in the Department of Electrical Engineering at Tsinghua University, hosted by Assoc. Prof. Ning Zhang.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Visiting scholarship at Tsinghua University</h2>
+      <p class="news-copy listing-text">Began a two-month visiting scholarship in the Department of Electrical Engineering at Tsinghua University, hosted by Assoc. Prof. Ning Zhang.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="16" data-listing-date-sort="1751324400000">
@@ -375,7 +424,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-07-01">2025-07-01</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Guoxuan Cui presented our work on stability constraints in sequential operational scheduling at the IEEE PES General Meeting 2025 in Austin.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">IEEE PES General Meeting presentation</h2>
+      <p class="news-copy listing-text">Guoxuan Cui presented our work on stability constraints in sequential operational scheduling at the IEEE PES General Meeting 2025 in Austin.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="17" data-listing-date-sort="1746831600000">
@@ -383,7 +435,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-05-10">2025-05-10</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title">Released the preprint <em>LAPSO: A Unified Optimization View for Learning-Augmented Power System Operations</em>. <a href="https://arxiv.org/abs/2505.05203">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">LAPSO preprint</h2>
+      <p class="news-copy listing-text">Released the preprint <em>LAPSO: A Unified Optimization View for Learning-Augmented Power System Operations</em>. <a href="https://arxiv.org/abs/2505.05203">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="18" data-listing-date-sort="1743462000000">
@@ -391,7 +446,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-04-01">2025-04-01</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Helped host the inaugural launch of the CIGRE UK London Region Universities Hub at Imperial College London.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">CIGRE UK London Universities Hub</h2>
+      <p class="news-copy listing-text">Helped host the inaugural launch of the CIGRE UK London Region Universities Hub at Imperial College London.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="19" data-listing-date-sort="1740787200000">
@@ -399,7 +457,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-03-01">2025-03-01</time>
       <span class="news-category listing-category">Award</span>
     </div>
-    <p class="news-copy listing-title">Awarded Associate Fellowship of the Higher Education Academy (AFHEA) by Advance HE.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Associate Fellowship of Advance HE</h2>
+      <p class="news-copy listing-text">Awarded Associate Fellowship of the Higher Education Academy (AFHEA) by Advance HE.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="20" data-listing-date-sort="1740528000000">
@@ -407,7 +468,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-02-26">2025-02-26</time>
       <span class="news-category listing-category">Event</span>
     </div>
-    <p class="news-copy listing-title">Presented <em>Smart Predict and Optimize for Energy Forecast</em> with Dr Akylas Stratigakos in the G-PST/ESIG Reliable Energy Forecasting webinar series.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Reliable Energy Forecasting webinar</h2>
+      <p class="news-copy listing-text">Presented <em>Smart Predict and Optimize for Energy Forecast</em> with Dr Akylas Stratigakos in the G-PST/ESIG Reliable Energy Forecasting webinar series.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="21" data-listing-date-sort="1740096000000">
@@ -415,7 +479,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-02-21">2025-02-21</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title">Released <em>Qubit-Efficient Quantum Annealing for Stochastic Unit Commitment</em>, led by Wei Hong. <a href="https://arxiv.org/pdf/2502.15917">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Quantum annealing preprint</h2>
+      <p class="news-copy listing-text">Released <em>Qubit-Efficient Quantum Annealing for Stochastic Unit Commitment</em>, led by Wei Hong. <a href="https://arxiv.org/pdf/2502.15917">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="22" data-listing-date-sort="1738368000000">
@@ -423,7 +490,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2025-02-01">2025-02-01</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title"><em>On the Incorporation of Stability Constraints into Sequential Operational Scheduling</em> was accepted for the IEEE PES General Meeting 2025. <a href="https://arxiv.org/abs/2411.11652">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">IEEE PES General Meeting acceptance</h2>
+      <p class="news-copy listing-text"><em>On the Incorporation of Stability Constraints into Sequential Operational Scheduling</em> was accepted for the IEEE PES General Meeting 2025. <a href="https://arxiv.org/abs/2411.11652">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="23" data-listing-date-sort="1731888000000">
@@ -431,7 +501,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2024-11-18">2024-11-18</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title">Released <em>On the Incorporation of Stability Constraints into Sequential Operational Scheduling</em>. <a href="https://arxiv.org/abs/2411.11652">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Stability-constrained scheduling preprint</h2>
+      <p class="news-copy listing-text">Released <em>On the Incorporation of Stability Constraints into Sequential Operational Scheduling</em>. <a href="https://arxiv.org/abs/2411.11652">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="24" data-listing-date-sort="1730419200000">
@@ -439,7 +512,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2024-11-01">2024-11-01</time>
       <span class="news-category listing-category">Career</span>
     </div>
-    <p class="news-copy listing-title">My PhD thesis, <em>Blending Data and Model for Robust and Secure Power System Operations</em>, was published by Imperial College London. <a href="https://spiral.imperial.ac.uk/handle/10044/1/112459">Thesis</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">PhD thesis published</h2>
+      <p class="news-copy listing-text">My PhD thesis, <em>Blending Data and Model for Robust and Secure Power System Operations</em>, was published by Imperial College London. <a href="https://spiral.imperial.ac.uk/handle/10044/1/112459">Thesis</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="25" data-listing-date-sort="1727737200000">
@@ -447,7 +523,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2024-10-01">2024-10-01</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title"><em>Efficient Sampling for Data-Driven Frequency Stability Constraint via Forward-Mode Automatic Differentiation</em> was accepted at IEEE PES ISGT Europe 2024. <a href="https://arxiv.org/abs/2407.15045">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">ISGT Europe paper</h2>
+      <p class="news-copy listing-text"><em>Efficient Sampling for Data-Driven Frequency Stability Constraint via Forward-Mode Automatic Differentiation</em> was accepted at IEEE PES ISGT Europe 2024. <a href="https://arxiv.org/abs/2407.15045">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="26" data-listing-date-sort="1727305200000">
@@ -455,7 +534,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2024-09-26">2024-09-26</time>
       <span class="news-category listing-category">Paper</span>
     </div>
-    <p class="news-copy listing-title">The MediaTek Research internship work <em>Exact, Tractable Gauss–Newton Optimization in Deep Reversible Architectures Reveals Poor Generalization</em> was accepted at NeurIPS. <a href="https://arxiv.org/abs/2411.07979">Paper</a>.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Deep reversible architectures paper</h2>
+      <p class="news-copy listing-text">The MediaTek Research internship work <em>Exact, Tractable Gauss–Newton Optimization in Deep Reversible Architectures Reveals Poor Generalization</em> was accepted at NeurIPS. <a href="https://arxiv.org/abs/2411.07979">Paper</a>.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="27" data-listing-date-sort="1719788400000">
@@ -463,7 +545,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2024-07-01">2024-07-01</time>
       <span class="news-category listing-category">Career</span>
     </div>
-    <p class="news-copy listing-title">Started as a Research Associate in the Control and Power Research Group, Department of Electrical and Electronic Engineering, Imperial College London.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">Research Associate at Imperial College London</h2>
+      <p class="news-copy listing-text">Started as a Research Associate in the Control and Power Research Group, Department of Electrical and Electronic Engineering, Imperial College London.</p>
+    </div>
   </article>
 
   <article class="news-item" data-index="28" data-listing-date-sort="1713308400000">
@@ -471,7 +556,10 @@ window.Quarto = {
       <time class="news-date listing-date" datetime="2024-04-17">2024-04-17</time>
       <span class="news-category listing-category">Career</span>
     </div>
-    <p class="news-copy listing-title">Successfully defended my PhD thesis.</p>
+    <div class="news-body">
+      <h2 class="news-title listing-title">PhD defence</h2>
+      <p class="news-copy listing-text">Successfully defended my PhD thesis.</p>
+    </div>
   </article>
 
 </div>
@@ -507,13 +595,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

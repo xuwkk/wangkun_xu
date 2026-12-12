@@ -34,12 +34,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,12 +79,14 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
 
 
 <link rel="stylesheet" href="../styles/site.css">
+<link rel="stylesheet" href="../styles/academic.css">
+<link rel="stylesheet" href="../styles/teaching.css">
 <meta property="og:title" content="An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization – Wangkun Xu">
 <meta property="og:description" content="Guest lecture at the 3rd International Summer School on IBR-Dominated Power Systems, with an open unit-commitment tutorial.">
 <meta property="og:site_name" content="Wangkun Xu">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed academic-page teaching-page course-detail-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -146,7 +147,7 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -154,14 +155,14 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#course-materials" id="toc-course-materials" class="nav-link" data-scroll-target="#course-materials">Course materials</a></li>
+  <li><a href="#course-materials" id="toc-course-materials" class="nav-link active" data-scroll-target="#course-materials">Course materials</a></li>
   <li><a href="#tutorial-workflow" id="toc-tutorial-workflow" class="nav-link" data-scroll-target="#tutorial-workflow">Tutorial workflow</a></li>
+  <li><a href="#course-details" id="toc-course-details" class="nav-link" data-scroll-target="#course-details">Course details</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -175,7 +176,7 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
 </div>
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
   
@@ -187,65 +188,37 @@ gtag('config', 'G-TSYFSJPRKH', { 'anonymize_ip': true});
 </header>
 
 
-<dl class="detail-meta">
-<div>
-<dt>
-Programme
-</dt>
-<dd>
-3rd International Summer School on IBR-Dominated Power Systems
-</dd>
-</div>
-<div>
-<dt>
-Institution
-</dt>
-<dd>
-University of Strathclyde, Glasgow
-</dd>
-</div>
-<div>
-<dt>
-Role
-</dt>
-<dd>
-Guest Lecturer
-</dd>
-</div>
-<div>
-<dt>
-Dates
-</dt>
-<dd>
-31 August–4 September 2026
-</dd>
-</div>
-</dl>
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">Summary</h2>
-<p>This guest lecture introduces an open workflow for learning a neural surrogate of small-signal stability and embedding that surrogate as an exact constraint in unit commitment. It was delivered at the third International Summer School on IBR-Dominated Power Systems, held at the University of Strathclyde in Glasgow. The school follows earlier editions at Imperial College London in 2024 and Tsinghua University in 2025.</p>
-<p>The accompanying tutorial uses a compact IEEE 14-bus example. It generates eigenvalue-labelled operating points, trains a small residual ReLU network, converts the trained model into mixed-integer linear constraints, and compares baseline and stability-constrained decisions.</p>
-</section>
+<p><span id="summary"></span>This guest lecture introduces an open workflow for learning a neural surrogate of small-signal stability and embedding that surrogate as an exact constraint in unit commitment. The 2026 summer school followed earlier editions at Imperial College London in 2024 and Tsinghua University in 2025.</p>
+<p>The accompanying tutorial uses a compact IEEE 14-bus example. Students compare baseline and stability-constrained scheduling decisions.</p>
 <section id="course-materials" class="level2">
-<h2 class="anchored" data-anchor-id="course-materials">Course materials</h2>
-<div class="resource-list">
-<div class="resource-item">
-<p><strong>Python tutorial</strong><br> <a href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">Open the GitHub repository</a></p>
-</div>
-<div class="resource-item">
-<p><strong>NCET package</strong><br> <a href="https://xuwkk.github.io/NCET/">Documentation</a> · <a href="https://pypi.org/project/ncet/">Install</a></p>
-</div>
-</div>
+<h2 data-anchor-id="course-materials">Course materials</h2>
+<!-- Generated by scripts/build_teaching.py; edit data/teaching.yml instead. -->
+<ul class="course-materials-list">
+  <li><a href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">Python tutorial (Open the GitHub repository)</a></li>
+  <li>NCET package · <a href="https://xuwkk.github.io/NCET/">Documentation</a> · <a href="https://pypi.org/project/ncet/">Install</a></li>
+</ul>
+
 </section>
 <section id="tutorial-workflow" class="level2">
-<h2 class="anchored" data-anchor-id="tutorial-workflow">Tutorial workflow</h2>
+<h2 data-anchor-id="tutorial-workflow">Tutorial workflow</h2>
 <p>The notebooks follow the modelling steps in order:</p>
 <ol type="1">
-<li>Run AC power flow, dynamic initialisation, and small-signal eigenvalue analysis with ANDES.</li>
+<li>Generate eigenvalue-labelled operating points using AC power flow, dynamic initialisation, and small-signal eigenvalue analysis in ANDES.</li>
 <li>Train a residual ReLU regressor in PyTorch to predict the critical eigenvalue real part.</li>
 <li>Encode the trained network as mixed-integer linear constraints with NCET.</li>
 <li>Solve the baseline and stability-constrained one-period unit commitment problems in CVXPY.</li>
 </ol>
+</section>
+<section id="course-details" class="level2">
+<h2 data-anchor-id="course-details">Course details</h2>
+<!-- Generated by scripts/build_teaching.py; edit data/teaching.yml instead. -->
+<dl class="course-details">
+  <div><dt>Programme</dt><dd>3rd International Summer School on IBR-Dominated Power Systems</dd></div>
+  <div><dt>Institution</dt><dd>University of Strathclyde, Glasgow</dd></div>
+  <div><dt>Role</dt><dd>Guest Lecturer</dd></div>
+  <div><dt>Dates</dt><dd>31 August–4 September 2026</dd></div>
+</dl>
+
 
 
 </section>
@@ -271,13 +244,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

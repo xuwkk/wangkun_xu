@@ -1,0 +1,86 @@
+/* Teaching layout. Shared academic typography and navigation: academic.css. */
+.teaching-page main > section.level2 { margin-top: 2.5rem; }
+.teaching-page main > section.level2 + section.level2 {
+  border-top: 1px solid var(--wx-line);
+  padding-top: 1.05rem;
+}
+.teaching-page main > section.level2 > h2 {
+  margin: 0 0 1.1rem;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+.teaching-page .quarto-listing { margin: 0; padding: 0; }
+.teaching-page .teaching-course-list { display: grid; gap: 1.25rem; }
+.teaching-page .teaching-course {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0.75rem;
+}
+.teaching-page .teaching-course-title {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.06rem;
+  font-weight: 400;
+  line-height: 1.48;
+  letter-spacing: normal;
+}
+.teaching-page a.teaching-details-link {
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--wx-line);
+  border-radius: 0.2rem;
+  font: 0.82rem/1.5 var(--academic-sans);
+  text-decoration: none;
+}
+.teaching-page a.teaching-details-link:hover,
+.teaching-page a.teaching-details-link:focus-visible {
+  border-color: currentColor;
+  text-decoration: underline;
+}
+.teaching-page .teaching-course-meta,
+.teaching-page .teaching-gallery figcaption,
+.teaching-page .teaching-carousel-hint {
+  margin: 0.3rem 0 0;
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+.teaching-page .listing-years { white-space: nowrap; }
+.teaching-page .teaching-gallery { display: flex; }
+.teaching-page .teaching-gallery figure { flex: 0 0 55%; padding: 0; border: 0; }
+.teaching-page .teaching-gallery img { border-radius: 0; }
+.teaching-page .teaching-carousel-controls[hidden] { display: none; }
+.teaching-page .teaching-carousel-button { width: 44px; height: 44px; border-radius: 0; }
+
+.course-detail-page .course-materials-list {
+  padding-left: 1.2rem;
+}
+.course-detail-page .course-materials-list li + li {
+  margin-top: 0.35rem;
+}
+.course-detail-page .course-details {
+  color: var(--wx-muted);
+  font: 0.88rem/1.6 var(--academic-sans);
+}
+.course-detail-page .course-details > div {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: 0.6rem;
+  margin-bottom: 0.25rem;
+}
+.course-detail-page .course-details dt { font-weight: 600; }
+.course-detail-page .course-details dd { margin: 0; }
+
+@media (max-width: 575.98px) {
+  .teaching-page .teaching-gallery figure { flex-basis: 74%; }
+  .teaching-page main > section.level2 > h2 { font-size: 1.4rem; }
+}
+@media print {
+  .teaching-page .teaching-course, .teaching-page .teaching-gallery figure { break-inside: avoid; }
+}

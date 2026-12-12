@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -110,6 +110,7 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../../../styles/site.css">
+<link rel="stylesheet" href="../../../styles/academic.css">
 <meta property="og:title" content="Power System Operation: AC and DC Power Flow Model – Wangkun Xu">
 <meta property="og:description" content="AC and DC power-flow modelling in matrix form, following the MATPOWER convention.">
 <meta property="og:image" content="https://xuwkk.github.io/wangkun_xu/blog/posts/power-flow-modeling/img/2024-06-10-13-26-13.png">
@@ -223,7 +224,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">September 22, 2026</p>
+      <p class="date-modified">November 12, 2026</p>
     </div>
   </div>
     
@@ -247,10 +248,8 @@ window.Quarto = {
 <ul>
 <li><span class="math inline">\(i,j\in\mathcal{B}\)</span> index buses, <span class="math inline">\(\ell\in\mathcal{L}\)</span> indexes branches, and <span class="math inline">\(k\in\mathcal{G}\)</span> indexes generators;</li>
 <li>italic lower-case symbols denote scalars, bold lower-case symbols denote vectors, and bold upper-case symbols denote matrices;</li>
-<li>descriptive labels such as <span class="math inline">\(\mathrm{bus}\)</span>, <span class="math inline">\(\mathrm{br}\)</span>, <span class="math inline">\(\mathrm{sh}\)</span>, <span class="math inline">\(\mathrm{shift}\)</span>, and <span class="math inline">\(\mathrm{red}\)</span> are typeset upright;</li>
 <li><span class="math inline">\(\mathrm{j}=\sqrt{-1}\)</span> denotes the imaginary unit, <span class="math inline">\((\cdot)^\top\)</span> denotes transpose, and <span class="math inline">\((\cdot)^\ast\)</span> denotes element-wise complex conjugation.</li>
 </ul>
-<p>Subscripts identify a component, location, or element index. Upright superscripts identify the source of a term, such as <span class="math inline">\(\boldsymbol{p}_{\mathrm{f}}^{\mathrm{shift}}\)</span>, rather than an exponent.</p>
 </section>
 </section>
 <section id="ac-model" class="level2">
@@ -448,6 +447,32 @@ g_{\mathrm{sh},i}+\mathrm{j}b_{\mathrm{sh},i}.
 1
 \end{bmatrix}
 \]</span></p>
+<section id="deriving-the-dc-active-power-flow-from-the-ac-model" class="level3">
+<h3 class="anchored" data-anchor-id="deriving-the-dc-active-power-flow-from-the-ac-model">Deriving the DC Active Power Flow from the AC Model</h3>
+<p>The from side current becomes: <span class="math display">\[
+i_{\mathrm f,\ell}
+=\frac{1}{\mathrm jx_\ell}
+\left(
+\frac{v_{\mathrm f}}{\tau_\ell^2}
+-\frac{e^{\mathrm j\phi_\ell}}{\tau_\ell}v_{\mathrm t}
+\right).
+\]</span></p>
+<p>The complex power becomes: <span class="math display">\[
+s_{\mathrm f,\ell}=v_{\mathrm f}i_{\mathrm f,\ell}^{\ast}
+=\frac{\mathrm j}{x_\ell\tau_\ell^2}
+-\frac{\mathrm j}{x_\ell\tau_\ell}
+e^{\mathrm j(\theta_{\mathrm f}-\theta_{\mathrm t}-\phi_\ell)}.
+\]</span></p>
+<p>The real-part is <span class="math display">\[
+p_{\mathrm f,\ell} = \mathrm{Re}(s_{\mathrm f,\ell})
+=\frac{1}{x_\ell\tau_\ell}
+\sin(\theta_{\mathrm f}-\theta_{\mathrm t}-\phi_\ell) \approx \frac{1}{x_\ell\tau_\ell}
+(\theta_{\mathrm f}-\theta_{\mathrm t}-\phi_\ell).
+\]</span></p>
+<p>We can also use the same method to find <span class="math inline">\(p_{\mathrm t,\ell}\)</span>, which equals to <span class="math inline">\(-p_{\mathrm f,\ell}\)</span>.</p>
+</section>
+<section id="dc-power-flow-and-injection-modelling" class="level3">
+<h3 class="anchored" data-anchor-id="dc-power-flow-and-injection-modelling">DC Power Flow and Injection Modelling</h3>
 <p>Define the DC branch coefficient</p>
 <p><span class="math display">\[
 \beta_\ell=\frac{1}{x_\ell\tau_\ell},
@@ -502,6 +527,7 @@ p_{\mathrm{f},\ell}^{\mathrm{shift}}
 - \mathbf{C}_{\mathrm{g}}\boldsymbol{p}_{\mathrm{g}}
 = \boldsymbol{0}.
 \]</span></p>
+</section>
 <section id="ptdf-matrix" class="level3">
 <h3 class="anchored" data-anchor-id="ptdf-matrix">PTDF Matrix</h3>
 <p>The power transfer distribution factor (PTDF) matrix is the linear mapping from <strong>balanced bus active-power injections</strong> to branch active-power flows under the DC model. Let</p>
@@ -529,6 +555,7 @@ p_{\mathrm{f},\ell}^{\mathrm{shift}}
 + \boldsymbol{p}_{\mathrm{f}}^{\mathrm{shift}}.
 \end{aligned}
 \]</span></p>
+<p>Assume there is no transformer so <span class="math inline">\(\boldsymbol{p}_{\mathrm{bus}}^{\mathrm{shift}} = 0\)</span> and <span class="math inline">\(\boldsymbol{p}_{\mathrm{f}}^{\mathrm{shift}} = 0\)</span>.</p>
 <p>The matrix <span class="math inline">\(\mathbf{B}_{\mathrm{bus}}\)</span> is singular because adding the same constant to every bus angle does not change any branch angle difference. Select one bus <span class="math inline">\(s\)</span> as the angle reference and set</p>
 <p><span class="math display">\[
 \theta_s = 0.
@@ -612,7 +639,6 @@ p_{\mathrm{f},\ell}^{\mathrm{shift}}
 -
 \mathbf{H}\boldsymbol{p}_{\mathrm{bus}}^{\mathrm{shift}}.
 \]</span></p>
-<p>The second term is the fixed flow offset. GridForge stores it in MW as <code>branch_flow_offset_mw</code>; the two direct shift terms are exposed in p.u. as <code>branch_shift_injection_pu</code> and <code>bus_shift_injection_pu</code>.</p>
 <blockquote class="blockquote">
 <p>The matrix definitions and phase-shift signs above follow MATPOWER’s <a href="https://matpower.org/documentation/ref-manual/legacy/functions/makeBdc.html"><code>makeBdc</code></a> and <a href="https://matpower.org/documentation/ref-manual/legacy/functions/makePTDF.html"><code>makePTDF</code></a> conventions.</p>
 </blockquote>

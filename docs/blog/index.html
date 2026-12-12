@@ -36,12 +36,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/quarto.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -140,12 +139,14 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../styles/site.css">
+<link rel="stylesheet" href="../styles/academic.css">
+<link rel="stylesheet" href="../styles/blog.css">
 <link rel="alternate" type="application/rss+xml" title="Wangkun Xu" href="index.xml" data-external="1"><meta property="og:title" content="Blog – Wangkun Xu">
 <meta property="og:description" content="Learning notes on machine learning, optimisation, and power systems.">
 <meta property="og:site_name" content="Wangkun Xu">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed academic-page blog-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -272,7 +273,7 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="UG93ZXIlMjBzeXN0ZW1zJTJDRW5nbGlzaA==" data-listing-date-sort="1790031600000" data-listing-file-modified-sort="1790092067536" data-listing-date-modified-sort="1790031600000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1042">
+<div class="quarto-post image-right" data-index="0" data-categories="UG93ZXIlMjBzeXN0ZW1zJTJDRW5nbGlzaA==" data-listing-date-sort="1790031600000" data-listing-file-modified-sort="1794445821893" data-listing-date-modified-sort="1794441600000" data-listing-reading-time-sort="6" data-listing-word-count-sort="1060">
 <div class="thumbnail">
 <p><a href="../blog/posts/power-flow-modeling/index.html" class="no-external"></a></p><a href="../blog/posts/power-flow-modeling/index.html" class="no-external">
 <p class="card-img-top"><img src="posts/power-flow-modeling/img/2024-06-10-13-26-13.png"  class="thumbnail-image card-img"/></p>
@@ -350,6 +351,30 @@ No matching items
 </div>
 </div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script src="../scripts/blog-language-filter.js"></script>
+<script>
+(() => {
+  const initialiseTitleSort = () => {
+    if (!document.body.classList.contains("blog-page")) return;
+    const listing = window["quarto-listings"]?.["listing-listing"];
+    const titleOption = document.querySelector('#listing-listing-sort option[value="listing-title"]');
+    if (!listing || !titleOption) return;
+
+    // Quarto indexes the title's link HTML. Keep a text-only sort key so URLs
+    // do not determine alphabetical order, without rewriting the visible links.
+    for (const item of listing.items) {
+      const title = item.elm.querySelector(".listing-title")?.textContent || "";
+      item.values({ "listing-title-text": title.replace(/\s+/g, " ").trim() }, true);
+    }
+    titleOption.value = "listing-title-text";
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initialiseTitleSort, { once: true });
+  } else {
+    initialiseTitleSort();
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -370,13 +395,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

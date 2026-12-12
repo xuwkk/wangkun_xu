@@ -36,12 +36,11 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-4412607aa6b8aa0fd61536c99a29c053.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b7f71073174c40cd8ab8dae1e37c9972.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c5ccf395eecb82dc2fc5c775a6ceaf10.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,20 +70,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-current-courses .list');
+    const listingTargetEl = window.document.querySelector('#listing-msc-courses .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-status','listing-priority','listing-details','listing-notes','listing-tutorial',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
+      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-group','listing-featured','listing-priority','listing-details','listing-id','listing-description','listing-activities','listing-resources','listing-detail-meta','listing-material-cards',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
       
-      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-status","listing-priority","listing-details","listing-notes","listing-tutorial"],
+      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-group","listing-featured","listing-priority","listing-details","listing-id","listing-description","listing-activities","listing-resources","listing-detail-meta","listing-material-cards"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-current-courses'] = new List('listing-current-courses', options);
+    window['quarto-listings']['listing-msc-courses'] = new List('listing-msc-courses', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -99,20 +98,48 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-previous-courses .list');
+    const listingTargetEl = window.document.querySelector('#listing-summer-school-courses .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-status','listing-priority','listing-details','listing-notes','listing-tutorial',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
+      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-group','listing-featured','listing-priority','listing-details','listing-id','listing-description','listing-activities','listing-resources','listing-detail-meta','listing-material-cards','listing-dates',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
       
-      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-status","listing-priority","listing-details","listing-notes","listing-tutorial"],
+      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-group","listing-featured","listing-priority","listing-details","listing-id","listing-description","listing-activities","listing-resources","listing-detail-meta","listing-material-cards","listing-dates"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-previous-courses'] = new List('listing-previous-courses', options);
+    window['quarto-listings']['listing-summer-school-courses'] = new List('listing-summer-school-courses', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-assistance-courses .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-code','listing-institution','listing-level','listing-role','listing-duration','listing-years','listing-group','listing-featured','listing-priority','listing-details','listing-id','listing-description','listing-detail-title','listing-activities','listing-detail-role','listing-resources','listing-detail-meta','listing-material-cards',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-priority-sort'] }],
+      
+      searchColumns: ["listing-title","listing-code","listing-institution","listing-level","listing-role","listing-duration","listing-years","listing-group","listing-featured","listing-priority","listing-details","listing-id","listing-description","listing-detail-title","listing-activities","listing-detail-role","listing-resources","listing-detail-meta","listing-material-cards"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-assistance-courses'] = new List('listing-assistance-courses', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -168,14 +195,16 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles/site.css">
+<link rel="stylesheet" href="styles/academic.css">
+<link rel="stylesheet" href="styles/teaching.css">
 <meta property="og:title" content="Teaching – Wangkun Xu">
-<meta property="og:description" content="Current courses, teaching materials, and previous teaching at Imperial College London.">
+<meta property="og:description" content="MSc teaching, summer schools, and teaching assistance in machine learning and energy systems.">
 <meta property="og:image" content="https://xuwkk.github.io/wangkun_xu/images/teaching_2024.JPG">
 <meta property="og:site_name" content="Wangkun Xu">
 <meta property="og:image:alt" content="Wangkun Xu teaching in 2024">
 </head>
 
-<body class="nav-fixed">
+<body class="nav-fixed academic-page teaching-page">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -244,9 +273,9 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#current-teaching" id="toc-current-teaching" class="nav-link active" data-scroll-target="#current-teaching">Current teaching</a></li>
-  <li><a href="#previous-teaching" id="toc-previous-teaching" class="nav-link" data-scroll-target="#previous-teaching">Previous teaching</a></li>
-  <li><a href="#open-teaching-materials" id="toc-open-teaching-materials" class="nav-link" data-scroll-target="#open-teaching-materials">Open teaching materials</a></li>
+  <li><a href="#msc-teaching" id="toc-msc-teaching" class="nav-link active" data-scroll-target="#msc-teaching">MSc teaching</a></li>
+  <li><a href="#summer-schools" id="toc-summer-schools" class="nav-link" data-scroll-target="#summer-schools">Summer schools</a></li>
+  <li><a href="#teaching-assistance" id="toc-teaching-assistance" class="nav-link" data-scroll-target="#teaching-assistance">Teaching assistance</a></li>
   <li><a href="#in-the-classroom" id="toc-in-the-classroom" class="nav-link" data-scroll-target="#in-the-classroom">In the classroom</a></li>
   </ul>
 </nav>
@@ -261,7 +290,7 @@ window.Quarto = {
 
 <div>
   <div class="description">
-    Current courses, teaching materials, and previous teaching at Imperial College London.
+    MSc teaching, summer schools, and teaching assistance in machine learning and energy systems.
   </div>
 </div>
 
@@ -278,44 +307,30 @@ window.Quarto = {
 </header>
 
 
-<p>My teaching focuses on practical machine learning, data science, and optimisation for modern energy systems. Course pages provide concise descriptions, learning outcomes, lecture notes, coursework, and open tutorials.</p>
-<section id="current-teaching" class="level2">
-<h2 class="anchored" data-anchor-id="current-teaching">Current teaching</h2>
-<div id="listing-current-courses" class="quarto-listing quarto-listing-container-custom">
-<div class="course-list list">
+<p>My teaching focuses on practical machine learning, data science, and optimisation for modern energy systems.</p>
+<section id="msc-teaching" class="level2">
+<h2 data-anchor-id="msc-teaching">MSc teaching</h2>
+<div id="listing-msc-courses" class="quarto-listing quarto-listing-container-custom">
+<div class="teaching-course-list list">
 
-  <article class="course-card" data-index="0" data-listing-priority-sort="1">
+  <article class="teaching-course" data-index="0" data-listing-priority-sort="1">
     <div>
-      <p class="course-code listing-code">ELEC97077 · Smart Grid Technology</p>
-      <p class="course-title listing-title"><a href="teaching/ml4ps.html">Machine Learning and Data Science for Power Systems</a></p>
-      <p class="course-meta">MSc Future Power Networks · Department of Electrical and Electronic Engineering, Imperial College London</p>
-      <p class="course-role">Guest Lecturer · Lecturing, coursework, demonstrations, tutorials, and marking · 5 hours of lectures + 1-hour tutorial</p>
+      <h3 class="teaching-course-title listing-title">Machine Learning and Data Science for Power Systems</h3>
+      <p class="teaching-course-meta">
+        Guest Lecturer · ELEC97077 · Smart Grid Technology · <span class="listing-years">2024–2026</span>
+      </p>
     </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2024–2026</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/ml4ps.html">Details</a>
-        <a class="course-action" href="material/teaching/elec97077/ELEC97077_ML4PS_LectureNote_2526.pdf">Notes</a>
-        
-      </div>
-    </div>
+    <a class="teaching-details-link" href="teaching/ml4ps.html" aria-label="Details for Machine Learning and Data Science for Power Systems">Details</a>
   </article>
 
-  <article class="course-card" data-index="1" data-listing-priority-sort="2">
+  <article class="teaching-course" data-index="1" data-listing-priority-sort="2">
     <div>
-      <p class="course-code listing-code">MECH70039 · Data Science and Digitalisation</p>
-      <p class="course-title listing-title"><a href="teaching/ml-energy-systems.html">Introduction to Machine Learning for Energy Systems</a></p>
-      <p class="course-meta">MSc Sustainable Energy Futures · Energy Futures Lab, Imperial College London</p>
-      <p class="course-role">Guest Lecturer · Lecture and hands-on tutorial · 2-hour lecture + 2-hour tutorial</p>
+      <h3 class="teaching-course-title listing-title">Introduction to Machine Learning for Energy Systems</h3>
+      <p class="teaching-course-meta">
+        Guest Lecturer · MECH70039 · Data Science and Digitalisation · <span class="listing-years">2025–2026</span>
+      </p>
     </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2025–2026</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/ml-energy-systems.html">Details</a>
-        <a class="course-action" href="material/teaching/mech70039/MECH70039_Intro2ML_2526.pdf">Notes</a>
-        <a class="course-action" href="https://github.com/xuwkk/intro2ml-coding-tutorial">Tutorial</a>
-      </div>
-    </div>
+    <a class="teaching-details-link" href="teaching/ml-energy-systems.html" aria-label="Details for Introduction to Machine Learning for Energy Systems">Details</a>
   </article>
 
 </div>
@@ -324,60 +339,29 @@ No matching items
 </div>
 </div>
 </section>
-<section id="previous-teaching" class="level2">
-<h2 class="anchored" data-anchor-id="previous-teaching">Previous teaching</h2>
-<div id="listing-previous-courses" class="quarto-listing quarto-listing-container-custom">
-<div class="course-list list">
+<section id="summer-schools" class="level2">
+<h2 data-anchor-id="summer-schools">Summer schools</h2>
+<div id="listing-summer-school-courses" class="quarto-listing quarto-listing-container-custom">
+<div class="teaching-course-list list">
 
-  <article class="course-card" data-index="0" data-listing-priority-sort="1">
+  <article class="teaching-course" data-index="0" data-listing-priority-sort="2">
     <div>
-      <p class="course-code listing-code">MSc Sustainable Energy Futures</p>
-      <p class="course-title listing-title"><a href="teaching/data-science-ta.html">Data Science and Digitalisation in the Energy Sector</a></p>
-      <p class="course-meta">Master's project teaching · Energy Futures Lab, Imperial College London</p>
-      <p class="course-role">Postgraduate Teaching Assistant · Tutorial instruction and assessment</p>
+      <h3 class="teaching-course-title listing-title">Introduction to Machine Learning with Examples in Power Systems</h3>
+      <p class="teaching-course-meta">
+        Guest Lecturer · Department of Electrical and Electronic Engineering, Imperial College London · <span class="listing-years">2026</span>
+      </p>
     </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2021–2025</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/data-science-ta.html">Details</a>
-        
-        
-      </div>
-    </div>
+    <a class="teaching-details-link" href="teaching/summer-school-2026.html" aria-label="Details for Introduction to Machine Learning with Examples in Power Systems">Details</a>
   </article>
 
-  <article class="course-card" data-index="1" data-listing-priority-sort="2">
+  <article class="teaching-course" data-index="1" data-listing-priority-sort="3">
     <div>
-      <p class="course-code listing-code">Imperial College Summer School 2026</p>
-      <p class="course-title listing-title"><a href="teaching/summer-school-2026.html">Introduction to Machine Learning with Examples in Power Systems</a></p>
-      <p class="course-meta">Imperial College Summer School · Department of Electrical and Electronic Engineering, Imperial College London</p>
-      <p class="course-role">Guest Lecturer · Lecturing and group-project tutorials · 6 hours</p>
+      <h3 class="teaching-course-title listing-title">An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization</h3>
+      <p class="teaching-course-meta">
+        Guest Lecturer · University of Strathclyde, Glasgow · <span class="listing-years">2026</span>
+      </p>
     </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2026</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/summer-school-2026.html">Details</a>
-        <a class="course-action" href="material/teaching/summer-school-2026/ImperialCollege_SummerSchool_26.pdf">Notes</a>
-        <a class="course-action" href="https://github.com/xuwkk/intro2ml-coding-tutorial">Tutorial</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="course-card" data-index="2" data-listing-priority-sort="3">
-    <div>
-      <p class="course-code listing-code">3rd International Summer School on IBR-Dominated Power Systems</p>
-      <p class="course-title listing-title"><a href="teaching/ibr-summer-school-2026.html">An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization</a></p>
-      <p class="course-meta">International Summer School · University of Strathclyde, Glasgow</p>
-      <p class="course-role">Guest Lecturer</p>
-    </div>
-    <div class="course-side">
-      <p class="course-years listing-years">2026</p>
-      <div class="course-actions">
-        <a class="course-action" href="teaching/ibr-summer-school-2026.html">Details</a>
-        
-        <a class="course-action" href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">Tutorial</a>
-      </div>
-    </div>
+    <a class="teaching-details-link" href="teaching/ibr-summer-school-2026.html" aria-label="Details for An Open-Source Toolbox for Embedding Neural Stability Surrogates in Stability-Constrained Optimization">Details</a>
   </article>
 
 </div>
@@ -386,31 +370,29 @@ No matching items
 </div>
 </div>
 </section>
-<section id="open-teaching-materials" class="level2">
-<h2 class="anchored" data-anchor-id="open-teaching-materials">Open teaching materials</h2>
-<div class="resource-list">
-<div class="resource-item">
-<strong>ML for Power Systems</strong><br><a href="material/teaching/elec97077/ELEC97077_ML4PS_LectureNote_2526.pdf">2025–26 lecture notes</a>
+<section id="teaching-assistance" class="level2">
+<h2 data-anchor-id="teaching-assistance">Teaching assistance</h2>
+<div id="listing-assistance-courses" class="quarto-listing quarto-listing-container-custom">
+<div class="teaching-course-list list">
+
+  <article class="teaching-course" data-index="0" data-listing-priority-sort="1">
+    <div>
+      <h3 class="teaching-course-title listing-title">Data Science and Digitalisation in the Energy Sector</h3>
+      <p class="teaching-course-meta">
+        Postgraduate Teaching Assistant · MSc Sustainable Energy Futures · <span class="listing-years">2021–2025</span>
+      </p>
+    </div>
+    <a class="teaching-details-link" href="teaching/data-science-ta.html" aria-label="Details for Data Science and Digitalisation in the Energy Sector">Details</a>
+  </article>
+
 </div>
-<div class="resource-item">
-<strong>Introduction to ML for Energy Systems</strong><br><a href="material/teaching/mech70039/MECH70039_Intro2ML_2526.pdf">2025–26 lecture notes</a>
-</div>
-<div class="resource-item">
-<strong>Imperial College Summer School</strong><br><a href="material/teaching/summer-school-2026/ImperialCollege_SummerSchool_26.pdf">2026 lecture notes</a>
-</div>
-<div class="resource-item">
-<strong>IBR summer school tutorial</strong><br><a href="https://github.com/xuwkk/Neural-SmallSignal-UC-Tutorial">Small-signal stability-constrained unit commitment</a>
-</div>
-<div class="resource-item">
-<strong>Hands-on Python tutorial</strong><br><a href="https://github.com/xuwkk/intro2ml-coding-tutorial">SVM, PCA, k-means, and Chronos</a>
-</div>
-<div class="resource-item">
-<strong>Previous coursework</strong><br><a href="material/teaching/elec97077/ELEC97077_Coursework_2425.pdf">ELEC97077 coursework brief</a>
+<div class="listing-no-matching d-none">
+No matching items
 </div>
 </div>
 </section>
 <section id="in-the-classroom" class="level2">
-<h2 class="anchored" data-anchor-id="in-the-classroom">In the classroom</h2>
+<h2 data-anchor-id="in-the-classroom">In the classroom</h2>
 <div class="teaching-carousel" data-teaching-carousel="">
 <div class="teaching-carousel-toolbar">
 <p class="teaching-carousel-hint">
@@ -427,21 +409,21 @@ Swipe, scroll, or use the arrows
 </div>
 <div id="teaching-gallery" class="teaching-gallery" data-carousel-track="" role="region" aria-roledescription="carousel" aria-label="Teaching photographs" tabindex="0">
 <figure class="figure">
-<img src="images/teaching_2024.JPG" alt="Wangkun Xu teaching in 2024" class="figure-img">
+<a href="images/teaching_2024.JPG"><img src="images/teaching_2024.JPG" alt="Wangkun Xu teaching in 2024" loading="lazy" class="figure-img"></a>
 <figcaption>
-Teaching in 2024
+Teaching in 2024.
 </figcaption>
 </figure>
 <figure class="figure">
-<img src="images/teaching_2025.jpeg" alt="Wangkun Xu teaching in 2025" class="figure-img">
+<a href="images/teaching_2025.jpeg"><img src="images/teaching_2025.jpeg" alt="Wangkun Xu teaching in 2025" loading="lazy" class="figure-img"></a>
 <figcaption>
-Teaching in 2025
+Teaching in 2025.
 </figcaption>
 </figure>
 <figure class="figure">
-<img src="images/teaching_2026.jpg" alt="Wangkun Xu teaching machine learning at Imperial College London in 2026" class="figure-img">
+<a href="images/teaching_2026.jpg"><img src="images/teaching_2026.jpg" alt="Wangkun Xu teaching machine learning at Imperial College London" loading="lazy" class="figure-img"></a>
 <figcaption>
-Teaching in 2026
+Teaching machine learning at Imperial College London, 2026.
 </figcaption>
 </figure>
 </div>
@@ -475,13 +457,6 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     }
   }
   toggleBodyColorPrimary();  
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
   const isCodeAnnotation = (el) => {
     for (const clz of el.classList) {
       if (clz.startsWith('code-annotation-')) {                     

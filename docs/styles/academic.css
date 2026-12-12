@@ -1,0 +1,120 @@
+/* Shared academic style. Opt in with body-classes: academic-page <page>-page.
+   Course detail pages and blog articles keep the base theme until explicitly migrated. */
+
+.academic-page {
+  --academic-width: 46rem;
+  --academic-sans: Arial, Helvetica, sans-serif;
+  --wx-bg: #fff;
+  --wx-surface: #fff;
+  --wx-ink: #262626;
+  --wx-muted: #626262;
+  --wx-line: #dedede;
+  --wx-navy: #285b8e;
+  --wx-teal: #285b8e;
+  background: var(--wx-bg);
+  color: var(--wx-ink);
+  letter-spacing: normal;
+}
+
+.academic-page main.content {
+  width: min(100%, var(--academic-width));
+  padding-top: 1.8rem;
+  padding-bottom: 2rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.academic-page main a {
+  color: var(--wx-navy);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--wx-navy) 40%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.academic-page main a:hover {
+  text-decoration-color: currentColor;
+}
+
+.academic-page .navbar {
+  border-bottom: 0;
+  background: var(--wx-bg);
+  backdrop-filter: none;
+}
+
+.academic-page .navbar-container {
+  max-width: calc(var(--academic-width) + 2.8rem);
+  margin-inline: auto;
+  padding-inline: 1.4rem;
+}
+
+.academic-page .navbar-brand-container, .academic-page .quarto-navbar-tools .quarto-navigation-tool {
+  display: none;
+}
+
+.academic-page .navbar-nav .nav-link {
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+  padding-block: 0.8rem;
+}
+
+.academic-page .navbar-nav .nav-link.active, .academic-page .navbar-nav .nav-link:hover {
+  color: var(--wx-navy);
+}
+
+.academic-page .navbar-toggler {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.academic-page .nav-footer {
+  max-width: calc(var(--academic-width) + 2.8rem);
+  margin-inline: auto;
+  background: var(--wx-bg);
+  color: var(--wx-muted);
+  font-family: var(--academic-sans);
+}
+
+.academic-page #quarto-back-to-top {
+  color: var(--wx-navy);
+}
+
+.academic-page h1 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.9rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: normal;
+}
+
+.academic-page #title-block-header {
+  margin: 0 0 1rem;
+}
+
+.academic-page #title-block-header .description {
+  display: none;
+}
+
+.academic-page nav[role="doc-toc"] {
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.academic-page #toc-title {
+  font-family: var(--academic-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+
+@media (max-width: 767.98px) {
+  .academic-page main.content { padding-top: 1.2rem; }
+  .academic-page .navbar-nav .nav-link { min-height: 44px; padding-block: 0.6rem; }
+}
+@media (max-width: 575.98px) {
+  .academic-page h1 { font-size: 1.65rem; }
+}
